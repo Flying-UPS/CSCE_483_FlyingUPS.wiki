@@ -44,5 +44,6 @@ This week, we did not have a planned meeting with the instructor or TA.  However
     * A: No, it does not.  (Side note: We do plan to pursue implementing a simple object detection system using sonic sensors that will allow the drone to avoid simple collisions with objects in its way.  Such a system could save us considerable amounts of money and time in the event that it prevents our drone from crashing.  
 
 Along with the questions asked to Dr. Song and Jasmine, we had a team meeting separate from faculty on Wednesday, September 7th.  The minutes of that meeting are as follows:
-* First bullet here!
-
+* Introduced ourselves to each other.  
+* Performed a team building exercise from _The Five Dysfunctions of a Team: Leadership_:
+    * 
