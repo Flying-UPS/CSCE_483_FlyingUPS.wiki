@@ -25,6 +25,9 @@ In order to facilitate testing our drone design, we purchased a FAA drone licens
 #### Summary:
 * Total budget: $150 per person x 4 people = $600
 * Expenditures:
+
+| Description | Cost |
+
     * FAA Drone Registration: $5
 * Total Expenditures: $5
 * Remaining budget: $595
