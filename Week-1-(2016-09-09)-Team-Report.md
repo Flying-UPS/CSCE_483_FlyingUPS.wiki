@@ -28,6 +28,7 @@ In order to facilitate testing our drone design, we purchased a FAA drone licens
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     * FAA Drone Registration: $5
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Total Expenditures: $5
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Remaining budget: $595
+&reg;
 
 ##Minutes
 
