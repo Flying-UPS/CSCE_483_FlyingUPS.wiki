@@ -1,0 +1,33 @@
+# Week of 20160905
+## Meeting 20160908
+
+My offline research:
+PX4 Info: http://dev.px4.io/starting-initial-config.html
+
+## Meeting 20160907
+September 19 - ABET Accreditation
+Sam
+- Meetings
+  - How long should our meetings be?
+  - How often should we have them?
+    - Until proposal is done, just 2 meetings a week
+- Project Points
+  - Official problem statement
+  - Personal Introductions
+  - 462 Projects
+  - 315 Experience
+  - Andrew
+     - Game. Did HW.
+     - Avoids conflict -- would rather work hard solo
+
+- Quadcopter Requirements
+  - Weight of package
+    - Need not pick up or drop package
+    - En route status?
+    - Minimum Distance
+- Control Requirements
+  - How do we get GPS/Data to Quadcopter
+    - Cell Phone
+    - GPS?
+- DONE FAA Registration
+  - Probably just need registration...let’s look it up
