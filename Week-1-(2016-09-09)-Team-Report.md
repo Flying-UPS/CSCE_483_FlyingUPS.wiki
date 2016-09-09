@@ -5,7 +5,33 @@
 ## Accomplishments this period
 
 We scavenged the lab room for parts that we believe may be pertinent to our project.  A short inventory of those parts is as follows:
-* First bullet here!
+* RPi 1
+* RPi 2
+* 4000 mAh battery
+* X-Frame
+* 9 extra propellors
+* 2 sonic sensors
+* HDMI to DVI cable
+* PixHawk kit
+* 4 motors attached to propellors
+* 1 extra motor with mounting piece
+* 5V transformer
+* SD and microSD to USB adapter
+* long Cat 5
+* Voltmeter
+* micro B charger cord
+* HDMI cable
+* Breadboard
+* Wires
+* 15 clear LEDS
+
+Laboratory computer reimaged with Debian.  
+Created project website on github
+Drone registered with FFA. Reg. No FA3R7XTMCK
+Shared past team experiences, strengths/weakness
+Established meeting times and location going forward
+Some preliminary designs decisions were made
+Some specifications were clarified with Dr. Song
 
 
 ## Plans for next period
