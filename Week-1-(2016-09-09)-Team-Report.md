@@ -74,4 +74,19 @@ Along with the questions asked to Dr. Song and Jasmine, we had a team meeting se
 * Performed a team building exercise from _The Five Dysfunctions of a Team: Leadership_:
     * Individually talked about ourselves and past project experience (Mostly 315 and 462)
     * Talked about our own strengths and our weaknesses and how they relate to the five dysfunctions.  
-    * 
+    * In order to get to know each other more, we all shared one random fact about ourselves.  
+* Laid out how we planned to conduct meetings and organize ourselves throughout the semester.  
+* Engaged in a short technical discussion wherein we laid out some of the ideas we immediately had based solely on the project description.  
+    * We discussed the merits/demerits of designing our own drone vs. buying a kit and assembling one.  
+    * If we built our own, what parts would we need to construct it successfully?
+        * Motors
+        * Motor Control
+        * Frame
+        * Method of control (Ways we might be able to issue commands to the drone)
+        * Communication (WiFi or GPS)
+        * Battery/battery life
+    * If we bought a kit, would we be able to tailor it to our needs?
+        * Would any kits be capable of carrying any weight, unmodified?
+        * Could we even afford a kit on our budget along with everything else that we need to purchase throughout the semester?
+        * Would a kit/prebuilt drone possess software that could be modified?
+* At the end of 
