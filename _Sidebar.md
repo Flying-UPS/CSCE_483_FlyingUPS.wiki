@@ -4,6 +4,7 @@
     * [[Week 2 (2016 09 16) Team Report]]
 * [[Technical Specifications]]
 * [[Individual Weekly Reports]]
+    * [[Andrew Kirfman Weekly Log]]
     * [[Sam Gwydir Weekly Log]]
     * [[Regan Vecera Weekly Log]]
-
+    * [[Diego Oliveros Weekly Log]]
