@@ -7,25 +7,19 @@ Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir
 
 **Agenda for Weekly Meeting:**  
 1. Share past team experiences, strengths/ weaknesses  
-&nbsp;a.Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members  
-
-   b.	Diego – quiet, likes to start something and stay with it until it is finished, familiar with lots of languages, some HW experience  
-
-   c.	Sam – Manages time, works set number of hours not all nighters. Very familiar with Unix environment. Project manager type roll.  
-
-   d.	Regan – quiet, SW focus, some app development experience. Values time highly  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. Diego – quiet, likes to start something and stay with it until it is finished, familiar with lots of languages, some HW experience  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. Sam – Manages time, works set number of hours not all nighters. Very familiar with Unix environment. Project manager type roll.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d. Regan – quiet, SW focus, some app development experience. Values time highly  
 
 2.Clarify specs with Dr. Song  
-
-   a.	No picking up, dropping off, or collision avoidance  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. No picking up, dropping off, or collision avoidance  
 
 3.Re-image Computer to have Linux  
 
 4.Lay out preliminary design ideas  
-
-a.	We have decided on making a web application/ web site (Andrew has experience) that will allow the user to control the drones and send en route updates  
-
-b.	Control will done with cellular and GPS modules connected to RPi (not going to put cell phone directly on board)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. We have decided on making a web application/ web site (Andrew has experience) that will allow the user to control the drones and send en route updates. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. Control will done with cellular and GPS modules connected to RPi (not going to put cell phone directly on board)  
 
 5.More parts salvaged  
 
