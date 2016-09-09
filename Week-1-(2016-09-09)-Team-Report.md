@@ -23,12 +23,11 @@ This week, we met as a team on
 In order to facilitate testing our drone design, we purchased a FAA drone license for $5 which allows us to fly any unmanned aerial device for the next three years.  We simply need to ascribe the registration number that we were given onto any craft that we create.  The $5 was paid out of pocket by Andrew Kirfman.  
 
 ####Summary:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Total budget: $150 per person x 4 people = $600
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Expenditures:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     * FAA Drone Registration: $5
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Total Expenditures: $5
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Remaining budget: $595
-&reg;
+* Total budget: $150 per person x 4 people = $600
+* Expenditures:
+    * FAA Drone Registration: $5
+* Total Expenditures: $5
+* Remaining budget: $595
 
 ##Minutes
 
