@@ -25,11 +25,13 @@ We scavenged the lab room for parts that we believe may be pertinent to our proj
 * Wires
 * 15 clear LEDS
 
+
 During lab times this week, we also performed the following tasks{:
 * Re-imaged one of our lab computers with Debian.  Three out of the four of us have laptops, so it is not critical to immediately re-image the other one.  Laboratory computer reimaged with Debian.  
 * Created project website on github: https://github.com/Flying-UPS/CSCE_483_FlyingUPS
 * Drone registered with FFA. Reg. No FA3R7XTMCK
 * Established meeting times and location going forward
+
 
 The answers to the questions asked during our first meeting are as follows:
 * **Andrew**: The motors that we found that belonged to an old discarded drone are discontinued by the original manufacturer.  They don't even have any information that we could use to identify their technical specifications.  As such, we may be required to purchase new motors that we can use in our final design.  Beforehand, these motors will suffice for testing.  
