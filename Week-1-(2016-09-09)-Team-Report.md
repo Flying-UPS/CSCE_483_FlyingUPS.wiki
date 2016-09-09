@@ -90,3 +90,8 @@ Along with the questions asked to Dr. Song and Jasmine, we had a team meeting se
         * Could we even afford a kit on our budget along with everything else that we need to purchase throughout the semester?
         * Would a kit/prebuilt drone possess software that could be modified?
 * At the end of the technical discussion, we put together a short list of tasks to be performed off-line by each of us.  That way, we could use the time between meetings effectively in order to advance our project.  
+* The tasks assigned are as follows.  The results are listed in the Accomplishments section.  
+    * **Andrew**: Research into the technical specifications of the drone parts and their relative usefulness in our project.  
+    * **Sam**: Find out how we can control the drone and issue commands/directions to it.  
+    * **Regan**: Determine the feasibility of usb GPS and 4G modules that we could possibly plug into an on-board raspberry pi computer.  
+    * **Diego**: Qualitatively measure power consumption of all possible devices and find some examples of battery systems that we potentially will need to use on the drone.  
