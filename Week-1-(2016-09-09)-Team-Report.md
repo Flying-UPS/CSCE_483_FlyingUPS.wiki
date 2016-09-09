@@ -89,4 +89,4 @@ Along with the questions asked to Dr. Song and Jasmine, we had a team meeting se
         * Would any kits be capable of carrying any weight, unmodified?
         * Could we even afford a kit on our budget along with everything else that we need to purchase throughout the semester?
         * Would a kit/prebuilt drone possess software that could be modified?
-* At the end of 
+* At the end of the technical discussion, we put together a short list of tasks to be performed off-line by each of us.  That way, we could use the time between meetings effectively in order to advance our project.  
