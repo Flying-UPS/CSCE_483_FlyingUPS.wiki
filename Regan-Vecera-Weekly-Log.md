@@ -18,7 +18,7 @@ Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir
 3.Re-image Computer to have Linux  
 
 4.Lay out preliminary design ideas  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. We have decided on making a web application/ web site (Andrew has experience) that will allow the user to control the drones and send en route updates. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. We have decided on making a web application/ web site (Andrew has experience) that will allow the user to control the drones and send en route updates.   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. Control will done with cellular and GPS modules connected to RPi (not going to put cell phone directly on board)  
 
 5.More parts salvaged  
