@@ -1,4 +1,8 @@
 # Week of 20160905
+## Meeting 20160909
+- Weekly Report
+  Came in to discuss team report and individual report. 
+  
 ## Meeting 20160908
 
 My offline research:
