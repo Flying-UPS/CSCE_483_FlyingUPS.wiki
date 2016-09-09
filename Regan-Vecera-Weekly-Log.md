@@ -2,12 +2,12 @@
 ## 9-9-16  
 
 ## 9-7-16
-****Members Present (4/4):
+****Members Present (4/4):  
 Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
 
 ****Agenda for Weekly Meeting:  
 1. Share past team experiences, strengths/ weaknesses  
- &nbsp;a.Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members  
+&nbsp;a.Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members  
 
    b.	Diego – quiet, likes to start something and stay with it until it is finished, familiar with lots of languages, some HW experience  
 
