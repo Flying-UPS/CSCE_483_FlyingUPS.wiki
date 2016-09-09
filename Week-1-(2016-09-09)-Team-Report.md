@@ -2,6 +2,8 @@
 
 ## Accomplishments this period
 
+We scavenged the lab room for parts that we believe may be pertinent to our project.  A short inventory of those parts is as follows:
+* First bullet here!
 
 
 ## Plans for next period
@@ -31,4 +33,14 @@ In order to facilitate testing our drone design, we purchased a FAA drone licens
 
 ##Minutes
 
+This week, we did not have a planned meeting with the instructor or TA.  However, we did ask a series of clarifying questions that helped us start to brainstorm about our desired plans for the project.  Those questions along with the answers provided were:
+* Does the drone have to actively pick up and drop off packages?  If not, can we design it such that the users are responsible for placing packages on and retrieving packages from the drone?  
+    * A: The drone does not need to be capable of picking up and dropping off packages autonomously.  It simply needs to be able to move from point A to point B once a package has been loaded.  
+* Can we build a website instead of a mobile application?
+    * A: Yes, if we believe that we can create a website that is pleasing to use and is functional.  
+* Does our drone have to possess collision avoidance?
+    * A: No, it does not.  (Side note: We do plan to pursue implementing a simple object detection system using sonic sensors that will allow the drone to avoid simple collisions with objects in its way.  Such a system could save us considerable amounts of money and time in the event that it prevents our drone from crashing.  
+
+Along with the questions asked to Dr. Song and Jasmine, we had a team meeting separate from faculty on Wednesday, September 7th.  The minutes of that meeting are as follows:
+* First bullet here!
 
