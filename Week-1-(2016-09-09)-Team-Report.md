@@ -50,7 +50,14 @@ Our next meeting time will be Monday, September 12th.  At that meeting, we will 
 
 ### Schedule & Milestones
 
-This week, we met as a team on 
+This week, we met for the first time as a team on Wednesday, September 7th.  The minutes and results of that meeting are documented in the Minutes section.  
+
+For the future, all team members have allocated a full three hours every Monday and Wednesday (1:00-4:00) for meetings and work together as a group.  This is in addition to the time spent in class on Tuesdays and Thursdays.  We have also agreed that deadlines and project due dates will necessitate meetings outside of these times.  They are as of yet unscheduled.  However, as soon as we know more about what work still needs to be put into completing an assignment, those extra meeting times will be listed on our schedule.  
+
+Milestones and Scheduling decisions for next week are as follows:
+* Meet on Monday (9/12/16) and fully hash out the design for our drone.  This includes final preliminary decisions into implementation/design of hardware and software for all systems.  This should give us a complete and total basis for writing our design document and presentation.  If we have any time left on Monday, it will be devoted to writing a first draft of the design document.  
+* Meet on Wednesday (9/14/16) and continue working on the design document and presentation for the full three hours.  The design document should be done by EOD on either Saturday or Sunday (determine a hard limit on this during our next meeting).  
+* Group members or open to potential meetings during the week in the event that they are needed to complete the design document.  Meetings will either be in person (in our lab room) or will occur online.  Whichever method of commyunication is most convenient for the group.  
 
 ### Teamwork
 
