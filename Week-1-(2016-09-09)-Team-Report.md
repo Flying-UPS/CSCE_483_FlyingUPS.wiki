@@ -1,5 +1,8 @@
 ## Weekly Meeting Agenda
 
+Note: We are assuming that this portion of the team report centers around our plans for the upcoming week.  The syllabus specifically states weekly meetings with the instructor and the TA.  As such, this section will be devoted to our plans pertaining to that, and also our plans to meet with each other.  
+
+As stated in detail during the scheduling section of this report, we plan to 
 
 
 ## Accomplishments this period
