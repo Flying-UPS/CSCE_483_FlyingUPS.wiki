@@ -6,3 +6,5 @@
 
 * [[Individual Weekly Reports]]
     * [[Sam Gwydir Weekly Log]]
+    * [[Regan Vecera Weekly Log]]
+
