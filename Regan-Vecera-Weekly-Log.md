@@ -1,15 +1,17 @@
 # Week of 9-5-2016  
 ## 9-9-16  
 
+## 9-7-16
 Members Present (4/4):
-Regan Vecera
-Andrew Kirfman
-Diego Oliveras
-Sam Gwydir
+Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
+
 Agenda for Weekly Meeting:
-1.	Share past team experiences, strengths/ weaknesses
-a.	Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members
-b.	Diego – quiet, likes to start something and stay with it until it is finished, familiar with lots of languages, some HW experience
+1. 	Share past team experiences, strengths/ weaknesses  
+
+   a.	Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members  
+
+   b.	Diego – quiet, likes to start something and stay with it until it is finished, familiar with lots of languages, some HW experience  
+
 c.	Sam – Manages time, works set number of hours not all nighters. Very familiar with Unix environment. Project manager type roll.
 d.	Regan – quiet, SW focus, some app development experience. Values time highly
 2.	Clarify specs with Dr. Song
