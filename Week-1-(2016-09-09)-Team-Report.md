@@ -2,7 +2,11 @@
 
 Note: We are assuming that this portion of the team report centers around our plans for the upcoming week.  The syllabus specifically states weekly meetings with the instructor and the TA.  As such, this section will be devoted to our plans pertaining to that, and also our plans to meet with each other.  
 
-As stated in detail during the scheduling section of this report, we plan to 
+We plan to meet with each other a minimum of two times next week in order to finish our design proposal/prepare for the presentation.  Scheduled meeting times are on Monday the 12th from 1:00 to 4:00 and on Wednesday the 14th also from 1:00 to 4:00.  
+
+After our first meeting on Monday, we hope to have a firm idea of what we intend to do in our project.  On Tuesday after lecture, it is our goal to bring these ideas to Dr. Song and the TA in order to obtain feedback and modify our design ideas before completing our report.   
+
+Further detail regarding future meeting plans and ideas is enumerated in detail in the Scheduling section of this report.  
 
 
 ## Accomplishments this period
