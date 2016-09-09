@@ -61,6 +61,10 @@ Milestones and Scheduling decisions for next week are as follows:
 
 ### Teamwork
 
+As enumerate in the Minutes section of this weekly report, our team spent a significant amount of time during our Wednesday meeting (around two hours) getting to know one another and working on team building exercises.  During this meeting, we strove to understand each others' work strategies and the ways with which they approach solving problems.  We specifically used past projects as examples into how we have experienced issues and dealt with them in the past.  Using the five dysfunctions from the required book as a guide, we identified our own weaknesses and hashed out plans for how we would deal with them in our new team environment.  
+
+All in all, our first group meeting to work on teamwork was helpful in understanding each other more effectively.  In the future, we will revisit team building activities in order to continue functioning smoothly as a unit.  
+
 ### Purchases
 
 In order to facilitate testing our drone design, we purchased a FAA drone license for $5 which allows us to fly any unmanned aerial device for the next three years.  We simply need to ascribe the registration number that we were given onto any craft that we create.  The $5 was paid out of pocket by Andrew Kirfman.  
