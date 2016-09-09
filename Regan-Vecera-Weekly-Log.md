@@ -5,27 +5,42 @@
 Members Present (4/4):
 Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
 
-Agenda for Weekly Meeting:
-1. 	Share past team experiences, strengths/ weaknesses  
+Agenda for Weekly Meeting:  
+1. Share past team experiences, strengths/ weaknesses  
 
    a.	Andrew – hard working, doesn’t like to brag about strengths, avoids conflict with unfamiliar team members  
 
    b.	Diego – quiet, likes to start something and stay with it until it is finished, familiar with lots of languages, some HW experience  
 
-c.	Sam – Manages time, works set number of hours not all nighters. Very familiar with Unix environment. Project manager type roll.
-d.	Regan – quiet, SW focus, some app development experience. Values time highly
-2.	Clarify specs with Dr. Song
-a.	No picking up, dropping off, or collision avoidance
-3.	Re-image Computer to have Linux
-4.	Lay out preliminary design ideas
-a.	We have decided on making a web application/ web site (Andrew has experience) that will allow the user to control the drones and send en route updates
-b.	Control will done with cellular and GPS modules connected to RPi (not going to put cell phone directly on board)
-5.	More parts salvaged
-6.	Register drone with FFA (Diego) Registration number: FA3R7XTMCK
-Work Assignments for next week
-1.	Diego – Research power supplies and requirements
-2.	Andrew – Research motors
-3.	Sam – Research flight control system
-4.	Regan – Research GPS and 4G cellular modules for RPi
+   c.	Sam – Manages time, works set number of hours not all nighters. Very familiar with Unix environment. Project manager type roll.  
+
+   d.	Regan – quiet, SW focus, some app development experience. Values time highly  
+
+2.Clarify specs with Dr. Song  
+
+   a.	No picking up, dropping off, or collision avoidance  
+
+3.Re-image Computer to have Linux  
+
+4.Lay out preliminary design ideas  
+
+a.	We have decided on making a web application/ web site (Andrew has experience) that will allow the user to control the drones and send en route updates  
+
+b.	Control will done with cellular and GPS modules connected to RPi (not going to put cell phone directly on board)  
+
+5.More parts salvaged  
+
+6.Register drone with FFA (Diego) Registration number: FA3R7XTMCK  
+
+Work Assignments for next week  
+
+1.	Diego – Research power supplies and requirements  
+
+2.	Andrew – Research motors  
+
+3.	Sam – Research flight control system  
+
+4.	Regan – Research GPS and 4G cellular modules for RPi  
+
 
 
