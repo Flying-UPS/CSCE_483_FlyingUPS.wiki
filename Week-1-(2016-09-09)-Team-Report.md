@@ -46,4 +46,6 @@ This week, we did not have a planned meeting with the instructor or TA.  However
 Along with the questions asked to Dr. Song and Jasmine, we had a team meeting separate from faculty on Wednesday, September 7th.  The minutes of that meeting are as follows:
 * Introduced ourselves to each other.  
 * Performed a team building exercise from _The Five Dysfunctions of a Team: Leadership_:
+    * Individually talked about ourselves and past project experience (Mostly 315 and 462)
+    * Talked about our own strengths and our weaknesses and how they relate to the five dysfunctions.  
     * 
