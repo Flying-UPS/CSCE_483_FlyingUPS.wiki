@@ -4,9 +4,9 @@
 My offline research:
 PX4 Info: http://dev.px4.io/starting-initial-config.html
 
-![](http://imgur.com/TKCy6YQ)
+![](http://i.imgur.com/TKCy6YQ.jpg)
 
-![](http://imgur.com/PHOoLF2)
+![](http://i.imgur.com/PHOoLF2.jpg)
 
 ## Meeting 20160907
 September 19 - ABET Accreditation
