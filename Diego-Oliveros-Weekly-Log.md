@@ -1,1 +1,69 @@
-Things
+# Information
+## Reference Materials
+Parts lists, specs, and costs will be decided next week. Individual research is being done on each of these.
+
+## Meeting notes
+### Week of 09/05
+#### 09/07 2:00 PM
+This meeting was a short one. It was spent cleaning our environment and discussing when our meetings would take place.
+It was decided that the best time for meetings for everyone was Monday-Wednesday, from 1:00 PM to 4:00 PM.
+#### 09/08 1:00 PM
+This meeting we introduced ourselves to each other, discussing about our past experiences with other classes, mainly 315 and 462. We also talked about our strengths and weaknesses, as well as experience with skills related to our project, such as programming, circuits, soldering, 3D printing, and such.
+Andrew Kirfman is skilled with HTTP, CSS, Latex, circuits, 3D printing, and project management.
+Sam Gwydir has experience in soldering, circuits and operating systems.
+Regan Vecera has had experience on app development and is experienced in Java and other programming languages.
+And me, Diego Oliveros, have software development experience in Java and other programming languages, as well as some soldering experience.
+
+After that, we started talking about the project, starting with what was required and how we would get there.
+The project is to have drone which can deliver a package from point A to point B, specified through an app.
+What is required is a drone which satisfies the following requirements:
+1. Can fly
+* Must be able to land and take off successfully
+* Must be able to navigate to a desired location
+2. Has a GPS
+3. Can communicate with an app to receive instructions as well as send status reports
+* Must be able to change its course if the user changes it on the app
+4. Must be on accordance with the [FAA safety regulations](https://www.faa.gov/uas/media/Part_107_Summary.pdf)
+
+What is NOT required of the drone:
+1. Pick up/drop off packages
+2. Collision avoidance
+
+Extra features that we discussed:
+1. Landing if low on power
+2. If we have time, have some sort of obstacle avoidance
+
+Materials needed:
+1. Motors, one for each rotor blade
+2. Rotor blades, we currently have 4 but might use 6 for more carrying capacity
+3. Motor control
+4. Frame
+5. Method of control
+6. Communication (WiFi or GPS)
+7. Battery
+8. Raspberry Pie, along with all its modules
+
+We decided to do a Web App instead of a mobile app for the following reasons:
+1. It is hard to make a multi platform app (Apple's iOS is very different from Android)
+2. None of us has any major mobile app experience, but many of us is experience in web apps
+3. Having a mobile app makes little sense if what the user wants is to have a purchase delivered, which is usually purchased online
+
+This meeting we purchased the FAA drone license to be able to legally fly our drone by ourselves.
+
+Some of the questions that came up this meeting were:
+* Should we buy a kit to modify or should we create a drone from scratch?
+* Which modules exist for Raspberry Pie which would help us create this drone?
+* Which battery would be sufficient for our drone?
+* Should we implement collision avoidance?
+* Should we build a mobile app instead of a web app?
+* How will we design our drone for a user to be able to place and retrieve packages from it?
+
+
+# Sketches
+![](http://i.imgur.com/PHOoLF2.jpg)
+
+# Results
+404 - Results not found
+
+# Thoughts
+I believe this is the perfect team for this job. It is probably one of the more challenging projects I've been in, but this team seems to be covering everyone's strengths in a very nice manner. I cannot see how this can go wrong.
