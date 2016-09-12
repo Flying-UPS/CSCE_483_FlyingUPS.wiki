@@ -1,7 +1,8 @@
-# Week of 9-5-2016  
-## 9-9-16  
+## Week of 9-12-2016  
+**Members Present (4/4):**  
+Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
 
-## 9-7-16
+## Week of 9-5-2016  
 **Members Present (4/4):**  
 Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
 
