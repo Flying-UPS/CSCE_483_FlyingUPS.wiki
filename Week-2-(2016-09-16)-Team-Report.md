@@ -1,3 +1,2 @@
-For Future Use
-
-Things and stuff...
+## Weekly Meeting Agenda  
+This week will center around the proposal and presentation. We will create an outline for the project proposal and then divide up the tasks according to each person's interests. We will independently research some parts and meet again later in the week to consolidate what we have found and write the other parts that require some collaboration. Once the parts list is done, we will order parts.  
