@@ -3,10 +3,10 @@ This week will center around the proposal and presentation. We will create an ou
 ## Accomplishments This Period  
 ## Plans for Next Week  
 ## Project Management Status
-## Minutes
-Meeting began at 1 p.m. with all members present  
-  
+## Minutes  
 ### Meeting 9-12-16  
+Meeting began at 1 p.m. with all members present  
+   
 Sam motioned to readjust meeting time from 1 p.m. - 4 p.m. to 12:40 p.m - 3:10 p.m. All were in favor and the motion carried  
   
 Diego, Regan, and Sam spent approximately 20 minutes searching for the PixHawk flight controller. It was not found.  
