@@ -1,3 +1,25 @@
+# Week of 20160912
+## Meeting 20160913
+
+- PixHawk
+  Still looking for pixhawk. Probably just going to order new one.
+- Worked on Proposal
+  - Approach for design validation
+  - Design Constraints & Feasibility
+  80% done on these pages
+  - Project Name
+  Regan came up with 'QUAC'
+
+## Meeting 20160912
+- Weekly Meeting
+  - Time Boxing
+  - Project Proposal
+    - Due Monday September 19
+    - Need CVs as opposed to Resume
+    - Rubric
+    - Worked out Project Proposal orally
+  - Team Goal & Individual Goal
+  - Moved Meetings to 12:40-15:10
 # Week of 20160905
 ## Meeting 20160909
 - Weekly Report
