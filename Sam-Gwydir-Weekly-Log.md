@@ -1,4 +1,25 @@
 # Week of 20160912
+## Meeting 20160914
+
+- Team Goal/Leadership Meeting
+  - Diego 
+    - Proposal
+      - Introduction
+      - Needs Statement
+      - Battery Research
+      - Goals
+  - Bought Pixhawk Kit from HobbyKing
+  - Started design writeup
+  - Regan
+    - Research
+      - Electric Speed Control 
+      - Telemetry
+  - Next Time:
+    - Andrew
+      - Paragraphs
+    - Everyone
+      - Proposal Slides
+
 ## Meeting 20160913
 
 - PixHawk
@@ -9,6 +30,12 @@
   80% done on these pages
   - Project Name
   Regan came up with 'QUAC'
+- Next time:
+  - Create presentation from proposal
+    - Use outline to create points on slides
+  - Rehearse if possible. Definitely rehearse time after.
+  - What kind of diagrams, pictures and figures would help us?
+    - How much does truck delivery cost? Bike Messenger?
 
 ## Meeting 20160912
 - Weekly Meeting
