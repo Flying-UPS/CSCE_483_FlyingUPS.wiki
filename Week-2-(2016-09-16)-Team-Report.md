@@ -15,7 +15,7 @@ Diego, Regan, and Sam spent approximately 20 minutes searching for the PixHawk f
   
 Andrew typed outline as the team brainstormed and provided input.  
   
-After completion of the outline, tasks were divide amongst team members
+After completion of the outline, tasks were divided amongst team members
 
 Meeting ajourned at 3:50 p.m.  
   
