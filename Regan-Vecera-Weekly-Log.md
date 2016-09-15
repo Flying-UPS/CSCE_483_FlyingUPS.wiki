@@ -1,6 +1,8 @@
 ## Week of 9-12-2016  
 **Members Present (4/4):**  
-Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
+Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir   
+  
+Most of my writing is already in the google docs, beyond that I have been doing some research on motors and ESCs on hobbyking.com  
 
 ## Week of 9-5-2016  
 **Members Present (4/4):**  
