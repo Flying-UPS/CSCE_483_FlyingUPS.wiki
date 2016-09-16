@@ -4,10 +4,10 @@ This week will center around the proposal and presentation. We will create an ou
 
 As of Friday morning, we have been able to complete a significant portion of our design document.  As soon as each individual finishes a section, it is edited by Andrew and then placed into a LaTeX document that will serve as a final container for our proposal.  
 
-As an aside, we have not yet began work on the powerpoint presentation.  However, we have set a goal goal to have it finished by the end of our meeting on Monday, September 19th.  
+As an aside, we have not yet began work on the powerpoint presentation.  However, we have set a goal to have it finished by the end of our meeting on Monday, September 19th.  
 
 ## Plans for Next Week  
-Next week we will submit the proposal and give a presentation. The first few days of the week will be dedicated to finishing those. Once the proposal is done, we will have an itemized budget and design specification that we can use to order parts. Parts will likely not be here next week so the time will be spent researching the frame of the aircraft and configuring the web server.    
+Next week we will submit the proposal and give the presentation. The first few days of the week will be dedicated to finishing those. Once the proposal is done, we will have an itemized budget and design specification that we can use to order parts. Parts will likely not be here next week so the time will be spent researching the frame of the aircraft and configuring the web server.    
 ## Project Management Status  
 ### Schedule and Milestones
 All team members are making progress on their assigned tasks.  As stated in the accomplishments section, our only milestones right now are to have the presentation document finished by Sunday evening and to have the powerpoint presentation done by Monday at 4 PM.  
