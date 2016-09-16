@@ -1,10 +1,25 @@
 ## Weekly Meeting Agenda  
 This week will center around the proposal and presentation. We will create an outline for the project proposal and then divide up the tasks according to each person's interests. We will independently research some parts and meet again later in the week to consolidate what we have found and write the other parts that require some collaboration. Once the parts list is done, we will order parts.  
-## Accomplishments This Period  
+## Accomplishments This Period 
+
+As of Friday morning, we have been able to complete a significant portion of our design document.  As soon as each individual finishes a section, it is edited by Andrew and then placed into a LaTeX document that will serve as a final container for our proposal.  
+
+As an aside, we have not yet began work on the powerpoint presentation.  However, we have set a goal goal to have it finished by the end of our meeting on Monday, September 19th.  
+
 ## Plans for Next Week  
 Next week we will submit the proposal and give a presentation. The first few days of the week will be dedicated to finishing those. Once the proposal is done, we will have an itemized budget and design specification that we can use to order parts. Parts will likely not be here next week so the time will be spent researching the frame of the aircraft and configuring the web server.    
 ## Project Management Status  
-All team members are making progress on their assigned tasks. 
+### Schedule and Milestones
+All team members are making progress on their assigned tasks.  As stated in the accomplishments section, our only milestones right now are to have the presentation document finished by Sunday evening and to have the powerpoint presentation done by Monday at 4 PM.  
+
+### Teamwork
+
+So far, we have not had any issues in this area.  Each team member has been working hard to accomplish the goals that were set out for them at the beginning of this last week.  
+
+### Purchases
+
+The only purchase that we made this week was the PixHawk drone controller that cost approximately $160.  This controller is generic and is essential to the design and operation of our drone.  As such, the team felt that it would be prudent to purchase it early so that we are not delayed because of it later on.  
+
 ## Minutes  
 ### Meeting 9-12-16  
 Meeting began at 1 p.m. with all members present  
