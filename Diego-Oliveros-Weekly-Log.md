@@ -17,16 +17,27 @@ Email address: doliveros@tamu.edu
 Parts lists, specs, and costs will be decided next week. Individual research is being done on each of these.
 
 ## Meeting notes
+### Week of 09/12
+#### 09/14 12:40 PM
+This meeting was mostly spent working on the proposal individually but together. 
+I wrote the introduction, including the needs statement and goals. I also did some more research on the battery. 
+Regan did more research on Electric Speed Control (ESC) and the telemetry.
+Andrew worked on the proposal and reviewing other people's work.
+Sam spent time researching a new Pixhawk, since the one on the lab disappeared. By the end we decided to buy a Pixhawk Kit from HobbyKing which includes a GPS module, the Pixhawk flight controller, and a telemetry.
+We also decided to use a telemetry instead of a 4G since we found out it has much more capability than we initially thought.
+#### 09/12 12:40 PM
+This meeting was spent dividing the project proposal between the four of us. We read through the requirements and started discussing the various sections orally with the team. We also spent a big amount of time searching for the PixHawk, with no luck.
+We decided to use the name Quick Unmanned Air Courier (QUAC) for our project team.
 ### Week of 09/05
-#### 09/07 2:00 PM
-This meeting was a short one. It was spent cleaning our environment and discussing when our meetings would take place.  
-It was decided that the best time for meetings for everyone was Monday-Wednesday, from 1:00 PM to 4:00 PM.  
 #### 09/08 1:00 PM
 This meeting we introduced ourselves to each other, discussing about our past experiences with other classes, mainly 315 and 462. We also talked about our strengths and weaknesses, as well as experience with skills related to our project, such as programming, circuits, soldering, 3D printing, and such.  
 Andrew Kirfman is skilled with HTTP, CSS, Latex, circuits, 3D printing, and project management.
 Sam Gwydir has experience in soldering, circuits and operating systems.  
 Regan Vecera has had experience on app development and is experienced in Java and other programming languages.
 And me, Diego Oliveros, have software development experience in Java and other programming languages, as well as some soldering experience.    
+#### 09/07 2:00 PM
+This meeting was was spent cleaning our environment and discussing when our meetings would take place.  
+It was decided that the best time for meetings for everyone was Monday-Wednesday, from 1:00 PM to 4:00 PM.  
 
 After that, we started talking about the project, starting with what was required and how we would get there.  
 The project is to have drone which can deliver a package from point A to point B, specified through an app.  
