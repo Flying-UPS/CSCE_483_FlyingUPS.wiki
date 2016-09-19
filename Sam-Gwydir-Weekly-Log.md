@@ -1,3 +1,10 @@
+# Week of 20160919
+## Meeting 20160919
+
+- Worked with Regan on ordering parts
+  - Read tutorial together
+- Wrote up alternative solutions paragraph in report
+
 # Week of 20160912
 ## Meeting 20160914
 
