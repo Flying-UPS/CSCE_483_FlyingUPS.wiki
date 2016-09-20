@@ -3,6 +3,8 @@
 
 - Worked with Regan on ordering parts
   - Read tutorial together
+  - http://www.hobbyking.com/hobbyking/forum/forum_posts.asp?TID=38561
+  - This guide helped us see that we probably should have used 6 or 8 motors, but was helpful beyond measure anyway.
 - Wrote up alternative solutions paragraph in report
 
 # Week of 20160912
