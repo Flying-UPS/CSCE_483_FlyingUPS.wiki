@@ -16,9 +16,9 @@ Regan has completed the scheduling of tasks (PERT and Gantt charts), ordered the
   
 ## Project Management Status  
 ### Schedule and Milestones
-*Proposal Complete
-*Presentation Complete
-*Drone frame and flight controller arrive 
+*Proposal Complete  
+*Presentation Complete  
+*Drone frame and flight controller arrive   
 
 ### Teamwork
 The team is meeting regularly, staying in contact via GroupMe, and working independently on their assigned parts. Andrew has been sick with food poisoning so Regan, Sam, and Diego will reassign his portion of the presentation and present without him. 
