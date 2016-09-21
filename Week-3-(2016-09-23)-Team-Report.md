@@ -38,7 +38,14 @@ This week we found many additional parts in labs which will give us many design 
 ###Meeting 9-21-16  
 12:50 - Meeting start, Andrew is out sick 
   
-1:30 - Divide up Andrew's parts of presentation  
+1:30 - Divide up Andrew's parts of presentation, all members keep working on presentation 
 
-1:45 - Measure drone dimensions   
+1:45 - Measure drone dimensions  
+
+2:20 - Diego reviewed Sam's sections of proposal  
+
+2:50 - Presentation dry run  
+
+3:30 - Meeting adjourned  
+
 
