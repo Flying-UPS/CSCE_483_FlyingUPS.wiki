@@ -5,6 +5,7 @@ This week will again center around the proposal and presentation. All members ha
 During this period, each member has been working on the project and presentation. Andrew has completed the social, environmental, and economic analysis portions of the report. He has also been helping Diego with the SW portion of the design specifications, helping Regan with surveying existing technologies, and formatting all our individual work into one cohesive document.  
 
 Diego has completed the executive summary, introduction, needs statement, and goals and objectives portions of the report. He also researched the radio telemetry module and helped Andrew with the software portion of the design specifications.  
+  
 Sam completed the design constraints and feasibility, evaluation of alternative solutions, approach for design validation, and has been working with Regan on the hardware portion of the design specifications.  
  
 Regan has completed the scheduling of tasks (PERT and Gantt charts), ordered the motors, ESC, battery, and aided Sam in writing and researching the hardware specifications.  
