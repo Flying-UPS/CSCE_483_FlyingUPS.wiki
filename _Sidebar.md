@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Proposal]]
 * [[FlyingUPS Weekly Reports]]
     * [[Week 1 (2016 09 09) Team Report]]
     * [[Week 2 (2016 09 16) Team Report]]
