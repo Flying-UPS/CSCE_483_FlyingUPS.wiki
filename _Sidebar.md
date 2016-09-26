@@ -5,6 +5,7 @@
     * [[Week 2 (2016 09 16) Team Report]]
     * [[Week 3 (2016 09 23) Team Report]]
     * [[Week 4 (2016 09 30) Team Report]]
+    * [[Week 5 (2016 10 07) Team Report]] 
 * [[Technical Specifications]]
 * [[Individual Weekly Reports]]
     * [[Andrew Kirfman Weekly Log]]
