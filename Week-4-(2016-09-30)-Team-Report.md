@@ -1,5 +1,5 @@
 ## Weekly Meeting Agenda  
-Andrew is still out sick, and progress has slowed as the motors, ESC, and battery have yet to arrive. In preparation for the critical design review (CDR), we have created a template and TODO list as a google doc and will be updating it as we progress. 
+Andrew is still out sick, and progress has slowed as the motors, ESC, and battery have yet to arrive. In preparation for the critical design review (CDR), we have created a template and TODO list as a google doc and will be updating it as we progress. As parts arrive, Sam and Regan will stress test them so that more accurate calculations and predictions can be made in regards to carry weight and range. Once the parts have been properly tested, Sam and Regan will work on the layout and wiring on the frame. Meanwhile, Diego will be researching the back-end communication infrastructure for the telemetry modules.  
 
 ## Accomplishments This Period  
 
@@ -9,17 +9,17 @@ Andrew is still out sick, and progress has slowed as the motors, ESC, and batter
 
   
 ## Project Management Status  
-Andrew is still out sick. We are expecting him back soon, so have not yet divided up the tasks for the CDR. However, if he is out too long and misses too much work, he may altogether drop classes. In the event that Andrew is unable to come back and continue work on the project, we will proceed as scheduled, maintain the current design objectives, and divide up work among the remaining three team members. If the project deadline is approaching and the current objectives cannot be achieved, then we may have to make some concessions with Dr. Song.  
+Andrew is still out sick. We are expecting him back soon, so have not yet divided up the tasks for the CDR. However, if he is out too long and misses too much work, he may altogether drop classes. In the event that Andrew is unable to come back and continue work on the project, we will proceed as scheduled, maintain the current design objectives, and divide up work among the remaining three team members. If the project deadline is approaching and the current objectives cannot be achieved as a 3 man team, then we may have to make some concessions with Dr. Song.  
 ### Schedule and Milestones
 
 
 ### Teamwork
 
 ### Purchases
-
+None
 
 ## Minutes  
-### Meeting   
+### Meeting 9-28-16   
   
 ### Meeting 9-26-16
 1:00 - Meeting start, Andrew is still out sick  
