@@ -1,11 +1,16 @@
-
-## Week of 9-12-2016  
+## Week of 9-23-2016  
+![9-21-16](https://cloud.githubusercontent.com/assets/22061552/18861025/cfc0035e-8447-11e6-9697-fc3d87f1c0a2.jpg)
+![9-19-16](https://cloud.githubusercontent.com/assets/22061552/18861023/cfbbbe8e-8447-11e6-87cd-accf2b3a9995.jpg)
+## Week of 9-16-2016  
 **Members Present (4/4):**  
 Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir   
   
 Most of my writing is already in the google docs, beyond that I have been doing some research on motors and ESCs on hobbyking.com  
+![9-14-16](https://cloud.githubusercontent.com/assets/22061552/18861026/cfc0acbe-8447-11e6-9124-5e74a870602d.jpg)
+![9-12-16](https://cloud.githubusercontent.com/assets/22061552/18861027/cfc0c15e-8447-11e6-97e3-a231f7aa1a99.jpg)
 
-## Week of 9-5-2016  
+
+## Week of 9-9-2016  
 **Members Present (4/4):**  
 Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir  
 
