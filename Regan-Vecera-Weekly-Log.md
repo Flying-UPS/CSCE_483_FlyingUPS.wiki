@@ -1,3 +1,4 @@
+
 ## Week of 9-12-2016  
 **Members Present (4/4):**  
 Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir   
@@ -37,6 +38,7 @@ Regan Vecera, Andrew Kirfman, Diego Oliveras, Sam Gwydir
 3.	Sam – Research flight control system  
 
 4.	Regan – Research GPS and 4G cellular modules for RPi  
-
+![9-7-16](https://cloud.githubusercontent.com/assets/22061552/18861024/cfbfed7e-8447-11e6-9f30-1d1a205aa6c7.jpg)
+![9-9-16](https://cloud.githubusercontent.com/assets/22061552/18861022/cfbb8996-8447-11e6-84c9-bb8a7c3a9961.jpg)
 
 
