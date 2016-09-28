@@ -21,10 +21,11 @@ None
 ## Minutes  
 ### Meeting 9-28-16   
   
-### Meeting 9-26-16
+### Meeting 9-26-16  
+In general, we discussed the current issue with Andrew and started looking toward the CDR. We decided it would be best if we work on it as we go. We decided to divide up parts, but didn't conclude how exactly.  
 1:00 - Meeting start, Andrew is still out sick  
 
-1:30 - Sam created template and TODO list for CDR  
+1:30 - 2:00 - Sam created template and TODO list for CDR. Diego and Regan weighed in  
   
 2:00 - 2:45 - Meeting adjourned, team lunch 
 
