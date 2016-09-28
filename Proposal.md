@@ -1,1 +1,1 @@
-[Proposal](https://github.com/Flying-UPS/CSCE_483_FlyingUPS/blob/master/Proposal/main.pdf)
+[Proposal](https://github.com/Flying-UPS/CSCE_483_FlyingUPS/blob/master/Proposal/CSCE_483_Project_Proposal.pdf)
