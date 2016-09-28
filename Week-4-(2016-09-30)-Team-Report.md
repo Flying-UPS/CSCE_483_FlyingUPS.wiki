@@ -1,5 +1,5 @@
 ## Weekly Meeting Agenda  
-Andrew is still out sick, and progress has slowed as the motors, ESC, and battery have yet to arrive. In preparation for the critical design review (CDR), we have created a template and TODO list as a google doc and will be updating it as we progress. As parts arrive, Sam and Regan will stress test them so that more accurate calculations and predictions can be made in regards to carry weight and range. Once the parts have been properly tested, Sam and Regan will work on the layout and wiring on the frame. Meanwhile, Diego will be researching the back-end communication infrastructure for the telemetry modules.  
+Andrew is still out sick, and progress has slowed as the motors, ESC, and battery have yet to arrive. In preparation for the critical design review (CDR), we have created a template and TODO list as a google doc and will be updating it as we progress. As parts arrive, Sam and Regan will stress test them so that more accurate calculations and predictions can be made in regards to carry weight and range. Once the parts have been properly tested, Sam and Regan will work on the layout and wiring on the frame. Meanwhile, Diego will be researching the back-end communication infrastructure for the telemetry modules.   
 
 ## Accomplishments This Period  
 
@@ -16,7 +16,11 @@ Andrew is still out sick. We are expecting him back soon, so have not yet divide
 ### Teamwork
 
 ### Purchases
-None
+Turnigy Programming card = $7.55  
+HXT 4mm to XT60 adapter = $7.45  
+HXT 4mm to T-plug adapter = $1.26  
+3.5mm bullet extenders (x4) = $7.54  
+
 
 ## Minutes  
 ### Meeting 9-28-16   
