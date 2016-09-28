@@ -23,7 +23,9 @@ HXT 4mm to T-plug adapter = $1.26
 ## Minutes  
 ### Meeting 9-28-16   
 This meeting saw the arrival of the ESC, motors, and battery. Each team member has taken to a different aspect of the design which will help achieve our deadline.  
+  
 12:50 - Meeting start, Andrew is still out sick. Regan, Sam, Diego present. Meeting begins with Regan announcing the arrival of the new parts.  
+  
 12:50 - 2:00 - Regan works on programming ESC. Diego downloads software package for flight controller and begins configuration. Sam charges battery and researches adapters.  
   
 2:00 - Sam addresses missing sections of proposal and resubmits.  
@@ -34,6 +36,7 @@ This meeting saw the arrival of the ESC, motors, and battery. Each team member h
  
 ### Meeting 9-26-16  
 In general, we discussed the current issue with Andrew and started looking toward the CDR. We decided it would be best if we work on it as we go. We decided to divide up parts, but didn't conclude how exactly.  
+  
 1:00 - Meeting start, Andrew is still out sick. Regan, Sam, Diego present.  
 
 1:30 - 2:00 - Sam created template and TODO list for CDR. Diego and Regan weighed in  
