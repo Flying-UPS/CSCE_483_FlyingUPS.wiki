@@ -14,10 +14,11 @@ Next week will see the most progress so far. The first thing that must be done i
   
 ## Project Management Status  
 ### Schedule and Milestones
-
-
-### Teamwork
-
+*  (2016/10/06) All parts have arrived (with exception of battery monitor) 
+*  Expected completion date: Nov. 20 
+  
+### Teamwork  
+Andrew will not be back so each remaining member of the team will have to carry more responsibility.
 ### Purchases
 none
 
