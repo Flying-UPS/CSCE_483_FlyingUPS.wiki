@@ -10,7 +10,7 @@ The parts ordered from last week arrived on 2016-10-06 they were:
  
 
 ## Plans for Next Week  
-
+Next week will see the most progress so far. The first thing that must be done is that Regan must program the ESC. This will only take one day. Meanwhile, Diego and Sam will be mounting the parts and connecting wires. Diego will then configure the ESC with the flight controller and a flight test is possible next week. At the very least we should get all the motors spinning in the correct direction. 
   
 ## Project Management Status  
 ### Schedule and Milestones
@@ -19,11 +19,15 @@ The parts ordered from last week arrived on 2016-10-06 they were:
 ### Teamwork
 
 ### Purchases
-
+none
 
 ## Minutes  
-### Meeting   
+### Meeting  (2016/10/03)  
+12:50 - Meeting start. Dr. Song updates Regan, Sam, and Diego with Andrew's status. The three reviewed the template of the CDR and make a google Doc TODO list.  
   
-### Meeting
+1- 2:30 - Mount parts  
+  
+2:40 - Meeting over   
+  
 
 
