@@ -1,5 +1,5 @@
 ## Week of 10-14-2016  
-This week I was able to program the ESC and as a team we completed the CDR and gave a presentation.  
+This week I was able to program the ESC and as a team we completed the CDR and gave a presentation. I also submitted peer reviews of my teammates. The meaning of 35C 5000mAh battery means that battery can supply a continuous 35 A for 5 hours. In regards to the motors, Kv stands for R.P.M/Volt. Our 850 Kv motors will spin at 850 rpm for each volt of difference between the leads. Lower values mean slower top speed but more torque.   
 ![10-10-16](https://cloud.githubusercontent.com/assets/22061552/19296883/44c804f8-9005-11e6-8ac4-cdda19b6f39f.jpg)  
 
 ## Week of 10-7-2016  
