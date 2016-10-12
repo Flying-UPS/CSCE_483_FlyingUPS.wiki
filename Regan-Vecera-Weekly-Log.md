@@ -1,3 +1,9 @@
+## Week of 10-14-2016  
+
+## Week of 10-7-2016  
+
+## Week of 9-30-2016  
+
 ## Week of 9-23-2016  
 ![9-21-16](https://cloud.githubusercontent.com/assets/22061552/18861025/cfc0035e-8447-11e6-9697-fc3d87f1c0a2.jpg)
 ![9-19-16](https://cloud.githubusercontent.com/assets/22061552/18861023/cfbbbe8e-8447-11e6-87cd-accf2b3a9995.jpg)
