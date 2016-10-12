@@ -1,9 +1,14 @@
 ## Week of 10-14-2016  
 This week I was able to program the ESC and as a team we completed the CDR and gave a presentation.  
+![10-10-16](https://cloud.githubusercontent.com/assets/22061552/19296883/44c804f8-9005-11e6-8ac4-cdda19b6f39f.jpg)  
+
 ## Week of 10-7-2016  
 We only had one meeting this week as progress was delayed waiting on additional parts  
+![10-3-16](https://cloud.githubusercontent.com/assets/22061552/19296884/44ca195a-9005-11e6-9169-a5c64eb0fbc0.jpg)  
+
 ## Week of 9-30-2016  
 This week we ordered additional parts that we only realized we needed after the ESC, motors, and battery arrived  
+![9-28-16](https://cloud.githubusercontent.com/assets/22061552/19296882/44c7dfbe-9005-11e6-8a69-30954dcc53c5.jpg)  
 
 ## Week of 9-23-2016  
 ![9-21-16](https://cloud.githubusercontent.com/assets/22061552/18861025/cfc0035e-8447-11e6-9697-fc3d87f1c0a2.jpg)
