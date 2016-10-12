@@ -20,8 +20,8 @@ Next week we will start putting all the components on the drone, take measuremen
   
 ## Project Management Status  
 ### Schedule and Milestones
-(Oct. 10 2016) - ESC programmed 
-(Oct. 12 2016) - Battery to ESC connection soldered 
+(Oct. 10 2016) - ESC programmed  
+(Oct. 12 2016) - Battery to ESC connection soldered  
 (Oct. 13 2016) - CDR complete, peer reviews complete  
 
 ### Teamwork
