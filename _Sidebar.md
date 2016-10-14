@@ -18,3 +18,4 @@
     * [[Sam Gwydir Weekly Log]]
     * [[Regan Vecera Weekly Log]]
     * [[Diego Oliveros Weekly Log]]
+* [[Contact info]]
