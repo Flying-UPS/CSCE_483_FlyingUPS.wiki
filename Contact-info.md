@@ -1,0 +1,13 @@
+## Contact information:  
+### Andrew Kirfman
+Phone number: 214-448-8654  
+Email address: andrew.kirfman@tamu.edu  
+### Sam Gwydir
+Phone number: 713-446-0367  
+Email address: sam@samgwydir.com  
+### Regan Vecera
+Phone number: 979-966-3313  
+Email address: regan.vecera@tamu.edu  
+### Diego Oliveros
+Phone number: 979-224-2304  
+Email address: doliveros@tamu.edu  
