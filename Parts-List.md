@@ -1,5 +1,5 @@
 ## Parts
-
+[HXT 4mm to XT60](https://www.amazon.com/Female-XT-60-Battery-Adapter-Lead/dp/B00JBPPKA0/ref=sr_1_2?ie=UTF8&qid=1476767580&sr=8-2&keywords=hxt+4mm+to+xt60) = $7.94  
 [HXT 4mm to T plug adapter](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=63480) = $1.26  
 [Turnigy programming card](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=33282) = $7.55  
 [Turnigy 850Kv motors (x4)](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=46784) = $117.72  
