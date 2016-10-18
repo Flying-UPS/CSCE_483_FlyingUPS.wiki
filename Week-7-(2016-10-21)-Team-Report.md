@@ -1,5 +1,5 @@
 ## Weekly Meeting Agenda  
-This week we will try to get the motors spinning and take measurements for the 3D printing. Sam will be out on an interview on Wednesday. Dr. Song has suggested we buy an actual RC controller and receiver. While those are on the way, the team can be planning the 3D printing and layout and configure the flight controller.  
+This week we will try to get the motors spinning and take measurements for the 3D printing. Sam will be out on Wednesday for an interview. Dr. Song has suggested we buy an actual RC controller and receiver. While those are on the way, the team can plan the 3D printing and layout and configure the flight controller.  
 
 ## Accomplishments This Period  
 Diego and Sam were able to successfully arm the flight controller, do a basic configuration, and get the GPS working. Despite all this however, the motors still did not spin. At this point, we have decided Regan should download new ground control software (GCS) on his laptop and begin working with the flight controller. Diego will focus more of his time on the client and server interface. Sam will focus on 3D printing and be using Solid Works to create either a .3MF or .AMF file that the TA can have printed. Due to size limitations of the printer, no piece can be longer than 5 inches.
@@ -21,8 +21,14 @@ The parts will arrive by next week and then we will finally be able to get the m
 [Servo leads](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=65789) = $2.10  
 
 ## Minutes  
-### Meeting   
+### Meeting (10-21-16)
   
-### Meeting
+### Meeting (10-17-16)  
+12:30 - Meeting start. Regan, Sam, and Diego are all present. Initially Diego and Sam began configuring the flight controller inside, but could not get a GPS lock. Regan takes some measurements of the drone's dimensions.    
+  
+1:10 - Team headed outside to test the GPS connection and to try and finish initial configuration. Throughout this process, the GPS satellite sent an accurate location and we achieved a solid green light on the flight controller but the motors did not spin.  
+  
+2:20 - Meeting adjourned  
+
 
 
