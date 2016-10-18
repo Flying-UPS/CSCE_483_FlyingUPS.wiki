@@ -15,7 +15,10 @@ The parts will arrive by next week and then we will finally be able to get the m
 ### Teamwork
 
 ### Purchases
-[Radio transmitter and receiver](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=43905) $65.89
+[Radio transmitter and receiver](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=43905) = $65.89  
+[Battery monitor](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=39085) = $4.30  
+[LCD backlight kit](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=38930) = $5.65  
+[Servo leads](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=65789) = $2.10  
 
 ## Minutes  
 ### Meeting   
