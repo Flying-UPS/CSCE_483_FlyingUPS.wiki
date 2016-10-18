@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Parts List]]  
 * [[Proposal]]
 * [[Critical Design Review]]
 * [[FlyingUPS Weekly Reports]]
@@ -12,7 +13,6 @@
     * [[Week 8 (2016 10 28) Team Report]]
     * [[Week 9 (2016 11 04) Team Report]]
     * [[Week 10 (2016 11 11) Team Report]] 
-* [[Technical Specifications]]
 * [[Individual Weekly Reports]]
     * [[Andrew Kirfman Weekly Log]]
     * [[Sam Gwydir Weekly Log]]
