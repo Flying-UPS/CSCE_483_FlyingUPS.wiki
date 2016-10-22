@@ -1,3 +1,11 @@
+## Week of 10-21-2016  
+This week began with the whole team working on getting the motors running. On monday, we spent a large amount of time outside HRBB trying to arm and fly the drone. We were able to ARM the drone, but no flight.  
+On Wednesday, I arrived at lab early to work on the drone. I first reprogrammed the ESC and the constant beeping noise stopped. I also downloaded Universal ground control station (UgCS) and Mission Planner on my computer. I could not get the drone to successfully arm so instead I took measurements that Sam can use when 3D printing. A picture of my meeting notes and the measurements taken are shown below.  
+![10_19_16](https://cloud.githubusercontent.com/assets/22061552/19620161/313966b8-983c-11e6-93eb-4a2e6cfb42ad.jpg)
+![10_17_16](https://cloud.githubusercontent.com/assets/22061552/19620160/313597c2-983c-11e6-892d-b62e117520ab.jpg)
+![measure1](https://cloud.githubusercontent.com/assets/22061552/19620158/3134ddfa-983c-11e6-94fd-92d388ba70f2.jpg)
+![measure2](https://cloud.githubusercontent.com/assets/22061552/19620159/3135619e-983c-11e6-96f4-546606d5eeec.jpg)  
+
 ## Week of 10-14-2016  
 This week I was able to program the ESC and as a team we completed the CDR and gave a presentation. I also submitted peer reviews of my teammates. The meaning of 35C 5000mAh battery means that battery can supply a continuous 35 A for 5 hours. In regards to the motors, Kv stands for R.P.M/Volt. Our 850 Kv motors will spin at 850 rpm for each volt of difference between the leads. Lower values mean slower top speed but more torque. 
 ![10-12-16](https://cloud.githubusercontent.com/assets/22061552/19404898/7bb42062-9237-11e6-8b2d-9a3c97d72537.jpg)  
