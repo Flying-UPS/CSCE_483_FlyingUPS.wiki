@@ -13,3 +13,5 @@ Propellers (Salvaged from lab)
 [Battery monitor](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=39085) = $4.30  
 [LCD backlight kit](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=38930) = $5.65  
 [Servo leads](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=65789) = $2.10  
+[PPM Encoder](https://www.amazon.com/Hooshion%C2%AE-Channel-Encoder-Pixhawk-Control/dp/B010USE520/ref=sr_1_4?ie=UTF8&qid=1477665095&sr=8-4&keywords=ppm+encoder) = $13.99  
+[Really Useful Box](https://www.amazon.com/Really-Useful-Liter-4-75-Purple/dp/B003H76YNK/ref=sr_1_19?s=home-garden&ie=UTF8&qid=1477666903&sr=1-19&keywords=really+useful+boxes) = $4.99    
