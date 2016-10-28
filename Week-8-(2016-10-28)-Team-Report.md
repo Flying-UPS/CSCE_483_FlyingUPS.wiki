@@ -18,7 +18,7 @@ Next week, Diego will work on the "back-end" (sending that address to the drone)
 No issues to report. Still meeting regularly and using Group Me for communication. All team members have mentioned future absences and there is a mutual understanding that we are all trying to find jobs while balancing school. Sam had an interview with Apple that went pretty well. Sam will be going to a conference on (11-9-16). Regan had a first round interview with Microsoft that went pretty well. Diego will be meeting with his Amazon team next week (11-2-16) and will not be at the meeting. Team lunch on Northgate on 10-26-16.  
 
 ### Purchases
-[PPM Encoder](https://www.amazon.com/Hooshion%C2%AE-Channel-Encoder-Pixhawk-Control/dp/B010USE520/ref=sr_1_4?ie=UTF8&qid=1477665095&sr=8-4&keywords=ppm+encoder) = $13.99
+[PPM Encoder](https://www.amazon.com/Hooshion%C2%AE-Channel-Encoder-Pixhawk-Control/dp/B010USE520/ref=sr_1_4?ie=UTF8&qid=1477665095&sr=8-4&keywords=ppm+encoder) = $13.99  
 [Really Useful Box](https://www.amazon.com/Really-Useful-Liter-4-75-Purple/dp/B003H76YNK/ref=sr_1_19?s=home-garden&ie=UTF8&qid=1477666903&sr=1-19&keywords=really+useful+boxes) = $4.99  
 
 ## Minutes  
@@ -30,7 +30,9 @@ No issues to report. Still meeting regularly and using Group Me for communicatio
 2:05 - Team leaves for lunch.  
   
 3:00 - Sam buys 'Really Useful Box' from Hobby Lobby.      
-  
+
+3:30 - Regan does basic set up of radio transmitter.  
+    
 ### Meeting (10-24-16)  
 12:40 - Meeting start all members present, begin testing motors.  
   
