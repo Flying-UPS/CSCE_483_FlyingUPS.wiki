@@ -1,5 +1,5 @@
 ## Weekly Meeting Agenda  
-
+This week we are developing the front end, wiring the drone, and 3D printing. More parts arrived and brought us to the realization that more parts were needed. 
 ## Accomplishments This Period  
 
  
