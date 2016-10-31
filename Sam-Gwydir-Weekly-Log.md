@@ -1,4 +1,62 @@
 # Week of 20160919
+## Meeting 20160920
+
+- Also note I'll be at MeetBSD and probably Grace Hopper
+- Grace Hopper
+  - October 19 - 21
+- MeetBSD
+  - Nov 11-12
+
+- Before the meeting
+  - Big leadership meeting
+    - Points from Andrew
+      - Sparked by Sam not getting project management section done by time Andrew
+        was editing.
+        
+    - My Points
+      - My fault it wasn't finished
+      - 9-5 is just a goal, but I do go to sleep at 9. I wake up early not stay up
+        late. That's probably worth planning on.
+      - The important thing for me is adding things to my calendar, which requires
+        time estimates -- things in my calendar get done on time.
+      - Overall though it was too bad it happened like this, I think we're
+        learning to delegate better.
+- Presentations
+  - Lightnet - ad hoc communications network
+  - No current easy setup for mesh network
+  - IOT today relies on SMI
+  - 1 byte/second
+  - At least 5 nodes
+  - They did:
+    - Summary
+    - Alternative Solutions
+      - Pros & Cons
+      - Explained them
+    - Proposed design (list)
+      - Went through each layer of design by each person who is responsible
+    - Design Validation
+      - Layered organization again
+    - Budget
+    - Sexy Gant chart
+      - Layered approach again
+    - Team Coordination
+    - Societal/Environmental Impact
+    - Conclusion
+    - Questions
+
+- Big Note: Dr. Song will criticize presentation DURING presentation -- take
+  note of weak points
+- We need to note where we're using 3D printing
+- Show theoretical limits of design -- not our limits we've set
+- SONG: 
+  * Better visual aids
+  * Detail a user scenario
+  * Software diagram?
+  * Hardware diagram for sure
+  * How cheap can we go?
+  * Come up with manufacturing budget 
+  * 20 minute limit
+
 ## Meeting 20160919
 
 - Worked with Regan on ordering parts
