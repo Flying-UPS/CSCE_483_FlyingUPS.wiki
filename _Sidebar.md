@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Parts List]]  
+* [[User Manuals/Guides]]  
 * [[Proposal]]
 * [[Critical Design Review]]
 * [[FlyingUPS Weekly Reports]]
