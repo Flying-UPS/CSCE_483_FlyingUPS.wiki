@@ -5,6 +5,7 @@
 - Start thinking about flight controller, telemetry and transmitter placement.
   - Use foam?
 - updating journals
+- Flight test with new remote -- all good.
 
 # Week of 20161028
 ## Meeting 20161026
