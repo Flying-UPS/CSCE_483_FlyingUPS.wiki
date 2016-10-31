@@ -1,3 +1,48 @@
+# Week of 20161030
+## Meeting 20161031
+
+- Happy Halloween!
+- Start thinking about flight controller, telemetry and transmitter placement.
+  - Use foam?
+- updating journals
+
+# Week of 20161028
+## Meeting 20161026
+
+- Got back from Apple interview
+- Chose Google Sketch up over auto cad -- auto cad seems to complex for our needs
+
+## Meeting 20161024
+- Begin motor testing
+
+# Week of 20161021
+## Meeting 20161021
+
+- Out for grace hopper
+
+## Meeting 20161017
+
+- Work on getting manual flight control
+    - had to override many flight checks to get connection
+    - Got GPS lock
+
+# Week of 20161009
+## Meeting 20161010
+
+- Divide up tasks for CDR 
+- Attempt to calibrate flight controller
+
+## Meeting 20161012
+
+- Divide up tasks for CDR 
+- Work on presentation
+- Solder battery connection
+
+# Week of 20161003
+## Meeting 20161012
+- Mount parts
+- Andrew progress
+
 # Week of 20160919
 ## Meeting 20160920
 
