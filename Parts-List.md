@@ -1,4 +1,5 @@
-## Parts
+# Parts
+## Drone Specific  
 Propellers (Salvaged from lab)  
 [Frame kit](http://www.hobbyking.com/hobbyking/store/__25557__AQ_600_Carbon_Fiber_Quadcopter_Frame_550mm.html) = $56.68  
 [HXT 4mm to XT60](https://www.amazon.com/Female-XT-60-Battery-Adapter-Lead/dp/B00JBPPKA0/ref=sr_1_2?ie=UTF8&qid=1476767580&sr=8-2&keywords=hxt+4mm+to+xt60) = $7.94  
@@ -14,4 +15,9 @@ Propellers (Salvaged from lab)
 [LCD backlight kit](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=38930) = $5.65  
 [Servo leads](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=65789) = $2.10  
 [PPM Encoder](https://www.amazon.com/Hooshion%C2%AE-Channel-Encoder-Pixhawk-Control/dp/B010USE520/ref=sr_1_4?ie=UTF8&qid=1477665095&sr=8-4&keywords=ppm+encoder) = $13.99  
-[Really Useful Box](https://www.amazon.com/Really-Useful-Liter-4-75-Purple/dp/B003H76YNK/ref=sr_1_19?s=home-garden&ie=UTF8&qid=1477666903&sr=1-19&keywords=really+useful+boxes) = $4.99    
+## Multi Purpose  
+[Really Useful Box](https://www.amazon.com/Really-Useful-Liter-4-75-Purple/dp/B003H76YNK/ref=sr_1_19?s=home-garden&ie=UTF8&qid=1477666903&sr=1-19&keywords=really+useful+boxes) = $6.99  
+[Digital Scale](http://www.harborfreight.com/digital-scale-95364.html) =  $19.99  
+[Digital Calipers](http://www.harborfreight.com/6-inch-composite-digital-caliper-93293.html) = $9.99  
+[Double sided tape](http://www.homedepot.com/p/3M-Scotch-1-in-x-1-66-yds-Outdoor-Mounting-Tape-411DC-SF/100575385) = $9.99  
+[Instant Epoxy](http://www.harborfreight.com/1-oz-instant-setting-super-adhesive-epoxy-96034.html) = $3.49  
