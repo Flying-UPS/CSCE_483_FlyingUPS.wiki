@@ -3,6 +3,7 @@ This week, we started to get more serious about 3D printing, but it seems the 3D
   
 ## Accomplishments This Period  
 This week, Diego made more progress on the back end development. He has achieved back and forth communication between his python and NodeJS. Regan bought a scale so a max load test can now be carried out. He also researched the different flight modes (see his notes). Sam purchased digital calipers and used them to get measurements that he will use for 3D printing. We have decided to 3D print a plate that will sit atop the current frame and slip over the 4 existing screw holes that are used to mount the cover. Measurements for the plate are shown below, thickness has not yet been determined. This plate will be attached to the existing frame by using epoxy. All the important flight hardware will then be attached to this plate using adhesive tape. The current plan for attaching the box is to velcro it in some fashion.  
+![Measurement3](https://cloud.githubusercontent.com/assets/22061552/20009640/48f68240-a273-11e6-9ddb-125794932f18.jpg)  
   
 ## Plans for Next Week  
 Next week Sam will design the plate we need and hopefully the request will be fulfilled in a timely manner. Meanwhile, Regan will handle the logistics of reimbursement and continue figuring out the radio controller. Diego will continue working on the back end.  
