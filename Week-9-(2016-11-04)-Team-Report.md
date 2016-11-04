@@ -14,7 +14,10 @@ Next week Sam will design the plate we need and hopefully the request will be fu
 ### Teamwork
 
 ### Purchases
-
+[Digital Scale](http://www.harborfreight.com/digital-scale-95364.html) =  $19.99  
+[Digital Calipers](http://www.harborfreight.com/6-inch-composite-digital-caliper-93293.html) = $9.99  
+[Double sided tape](http://www.homedepot.com/p/3M-Scotch-1-in-x-1-66-yds-Outdoor-Mounting-Tape-411DC-SF/100575385) = $9.99  
+[Instant Epoxy](http://www.harborfreight.com/1-oz-instant-setting-super-adhesive-epoxy-96034.html) = $3.49  
 
 ## Minutes  
 ### Meeting (11-2-16)  
