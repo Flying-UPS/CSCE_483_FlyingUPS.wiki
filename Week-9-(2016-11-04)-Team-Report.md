@@ -1,12 +1,12 @@
 ## Weekly Meeting Agenda  
-
-## Accomplishments This Period  
-
- 
-
-## Plans for Next Week  
-
+This week, we started to get more serious about 3D printing, but it seems the 3D printer is having issues right now. We tested the controller more and developed the back end some more.  
   
+## Accomplishments This Period  
+This week, Diego made more progress on the back end development. He has achieved back and forth communication between his python and NodeJS. Regan bought a scale so a max load test can now be carried out. He also researched the different flight modes (see his notes). Sam purchased digital calipers and used them to get measurements that he will use for 3D printing. We have decided to 3D print a plate that will sit atop the current frame and slip over the 4 existing screw holes that are used to mount the cover. Measurements for the plate are shown below, thickness has not yet been determined. This plate will be attached to the existing frame by using epoxy. All the important flight hardware will then be attached to this plate using adhesive tape. The current plan for attaching the box is to velcro it in some fashion.  
+  
+## Plans for Next Week  
+Next week Sam will design the plate we need and hopefully the request will be fulfilled in a timely manner. Meanwhile, Regan will handle the logistics of reimbursement and continue figuring out the radio controller. Diego will continue working on the back end.  
+    
 ## Project Management Status  
 ### Schedule and Milestones
 
@@ -17,8 +17,20 @@
 
 
 ## Minutes  
-### Meeting   
+### Meeting (11-2-16)  
+12:55 - Meeting start. Regan removes blades and tests the remote controller connection again. Diego makes progress on the back end. Sam tries to measure drone with digital calipers Regan bought. They are not accurate at all.  
   
-### Meeting
+1:20 - Sam goes to Home Depot to get digital calipers.  
+  
+2:45 - Sam returns and measures drone.  
+  
+3:00 - Meeting end  
+  
+### Meeting (10-31-16)  
+12:30 - Meeting start. Diego works on back end, Regan and Same configure the controller and run the motors up to full throttle. They tried to configure the 6 different channels, but only achieved 2. However that should be sufficient for our purposes. The drone appears to be functioning properly in terms of turning/rolling/rising but we will have to test outside to be sure.  
+  
+2:30 - 2:50 - Team lunch on northgate.  
+  
+2:50 - 3:30 - Team trip to home depot, Sam buys adhesive tape.  
 
 
