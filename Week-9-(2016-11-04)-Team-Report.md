@@ -20,7 +20,8 @@ Next week Sam will design the plate we need and hopefully the request will be fu
 [Digital Calipers](http://www.harborfreight.com/6-inch-composite-digital-caliper-93293.html) = $9.99  
 [Double sided tape](http://www.homedepot.com/p/3M-Scotch-1-in-x-1-66-yds-Outdoor-Mounting-Tape-411DC-SF/100575385) = $9.99  
 [Instant Epoxy](http://www.harborfreight.com/1-oz-instant-setting-super-adhesive-epoxy-96034.html) = $3.49  
-
+Better digital calipers = $39.99  
+  
 ## Minutes  
 ### Meeting (11-2-16)  
 12:55 - Meeting start. Regan removes blades and tests the remote controller connection again. Diego makes progress on the back end. Sam tries to measure drone with digital calipers Regan bought. They are not accurate at all.  
