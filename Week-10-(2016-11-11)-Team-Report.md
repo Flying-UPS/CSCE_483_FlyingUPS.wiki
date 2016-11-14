@@ -1,25 +1,24 @@
 ## Weekly Meeting Agenda  
 This week Sam will design the plate we need and hopefully the request will be fulfilled in a timely manner. Meanwhile, Regan will handle the logistics of reimbursement and continue figuring out the radio controller. Diego will continue working on the back end. Testing the lifting ability is a possibility this week.  
+Sam was out for a conference in the later part of the week and Diego and Regan agreed to work remotely. Therefore we only had one team meeting this week.  
     
 ## Accomplishments This Period  
-Diego designed a python script that will be run from within mission planner. This script will change the flying mode to Guided and set the necessary way points which have successfully been received via socket from the front end NodeJS code. Sam and Regan submitted their reimbursement paper work. Sam completed the design for the 3D plate and submitted the request to the TA to be fulfilled.  
- 
-
+Diego designed a python script that will be run from within mission planner. This script will change the flying mode to Guided and set the necessary way points which have successfully been received via socket from the front end NodeJS code. Sam and Regan submitted their reimbursement paper work. Sam completed the design for the 3D plate and submitted the request to the TA to be fulfilled. The request was fulfilled, but the part's dimensions are incorrect. We will have to redesign and reprint next week.
+  
 ## Plans for Next Week  
-
+Redesign and reprint the plate. This plate is preventing further testing. Diego will complete the back end. Hopefully testing will begin next week.
   
 ## Project Management Status  
 ### Schedule and Milestones
-
-
+(11-7-16) Python and NodeJS script successfully communicate.  
+(11-10-16) First version of holster plate printed.  
+  
 ### Teamwork
 
 ### Purchases
+We have completed the reimbursement paperwork and hopefully will not need to make any more purchases.  
 
-
-## Minutes  
-### Meeting   
-  
+## Minutes   
 ### Meeting (11-7-16)  
 12:45 - Sam and Regan arrive and begin doing reimbursement paperwork.  
   
