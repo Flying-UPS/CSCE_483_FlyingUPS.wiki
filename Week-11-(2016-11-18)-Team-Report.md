@@ -15,7 +15,7 @@ Some preliminary lift measurements were taken.
 ### Teamwork
 
 ### Purchases
-
+[Propellers] (https://hobbyking.com/en_us/hobbyking-slowfly-propeller-12x4-5-black-cw-ccw-4pcs.html) = $13.12   
 
 ## Minutes  
 ### Meeting   
