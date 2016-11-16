@@ -27,7 +27,11 @@ Some preliminary lift measurements were taken.
   
 1:50 - 2:30 - Lift testing. Initially, the motors were not spinning in the correct direction. Once that issues was resolved, we began taking more measurements. Our setup was very unstable to say the least and after getting a few measurements, the drone tipped off the platform and damaged 2 of the propellers. Initial results showed:  
 Power --- Lift
-  
+ 15% --- .16 lb  
+ 25% --- .73 lb
+ 35% --- 1.35 lb  
+ 45% --- 2.07 lb  
+ 
 2:30 - Regan orders 8 red propellers. Meeting adjourned.  
 
 
