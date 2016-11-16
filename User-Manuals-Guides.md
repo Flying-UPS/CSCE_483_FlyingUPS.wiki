@@ -11,3 +11,4 @@
 ###Radio Transmitter - Turnigy 9x  
   
 ###Motor wiring and blade mounting  
+![Rotation Scheme](http://s26.postimg.org/fifq82ejd/quad_motor_layout_3.jpg)  
