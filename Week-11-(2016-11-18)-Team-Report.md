@@ -10,15 +10,24 @@ Some preliminary lift measurements were taken.
   
 ## Project Management Status  
 ### Schedule and Milestones
-
-
+Original projected deadline is approaching (11-20)  
+We discover 3D printing is not a requirement (though it seems like Dr. Song would like it) (11-13)   
+  
 ### Teamwork
-
+We submitted the second round of peer reviews on (11-10) and brought up the issue for open discussion in our 11-14 meeting. No one had any major concerns, but Regan was concerned with getting the 3D plate printed and corrected and the team agreed that 3D printing doesn't matter if we can't fly.  
+  
 ### Purchases
-[Propellers] (https://hobbyking.com/en_us/hobbyking-slowfly-propeller-12x4-5-black-cw-ccw-4pcs.html) = $13.12   
-
+[Propellers] (https://hobbyking.com/en_us/hobbyking-slowfly-propeller-12x4-5-black-cw-ccw-4pcs.html) = $13.12  
+Plexi glass  
+Wood square  
+Black Spray Paint  
+Velcro  
+  
 ## Minutes  
-### Meeting   
+### Meeting (11-16-16)  
+12:50 - Sam and Regan check for damage after events from the preceding meeting. They rewire the motors so that the layout corresponds to the layout expected in Mission planner A,B,C,D with A being front right going in a CW direction. The picture below shows the correspondence between the motors and wiring from the ESC to the flight controller. Meanwhile, Diego is researching how to make his python script compatible with Mission Planner.  
+  
+2:15 - Meeting adjourned early. Regan drops off the five parts later in the day.   
   
 ### Meeting (11-14-16)  
 12:30 - Meeting starts. Sam asks if anyone has any comments from the peer review they would like to share. No major issues, but Regan is concerned with status of 3D printing. However, all members agree 3D printing doesn't matter if we can't fly.  
