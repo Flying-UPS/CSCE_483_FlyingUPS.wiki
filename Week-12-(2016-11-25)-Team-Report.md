@@ -2,8 +2,8 @@
 This week we will only have one meeting. We need to desperately figure out a solution for the holster plate because it is impeding further progress.  
   
 ## Accomplishments This Period  
-A Successful lift test was conducted with the 11.4 in. propellers. (11-21-16)  
-  
+The new propellers came in. Regan brought in the parts for the holster plate and quickly tried to cut it resulting in a very jagged edge. This piece can be used as a backup, but Sam will be cutting a better piece over the Thanksgiving holidays. Diego is trying to confirm communication between his second python script and the NodeJS code.  
+    
 ## Plans for Next Week  
 Next week we will finally have the holster plate done. Once all the parts have been attached, we will test manual flight, and some of the automatic features to help Diego finish the communication between front and back end.  
     
@@ -11,6 +11,8 @@ Next week we will finally have the holster plate done. Once all the parts have b
 ### Schedule and Milestones
 We are now behind schedule. It seems this is due to the slow progress of 3D printing and design change made in regards to the holster plate.  
   
+A Successful lift test was conducted with the 11.4 in. propellers. (11-21-16)   
+   
 ### Teamwork
 
 ### Purchases
