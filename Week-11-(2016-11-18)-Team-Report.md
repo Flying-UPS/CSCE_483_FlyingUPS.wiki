@@ -3,10 +3,9 @@ This week, we need to figure out a solution for the holster plate. Sam and Regan
 
 ## Accomplishments This Period  
 Some preliminary lift measurements were taken.  
- 
-
+  
 ## Plans for Next Week  
-
+Next week will be Thanksgiving break so we will likely only have 1 meeting. Diego will continue working on back end, Sam wants to take lift measurements, and Regan wants to get all the parts attached to the drone.  
   
 ## Project Management Status  
 ### Schedule and Milestones
