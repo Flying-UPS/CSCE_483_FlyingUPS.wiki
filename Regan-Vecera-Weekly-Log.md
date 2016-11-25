@@ -1,6 +1,15 @@
+## Week of 11-16-2016  
+This week, Sam wanted to conduct lift measurements, Diego kept working on the backend, and I tried to find a solution to the 3D printing problem. Last week I discovered that the 3D printed piece wouldn't fit (it was also much too heavy). I intended to correct this, but never got around to doing so. Sam was working on this problem on Monday as I was trying to find objects to weigh down the drone. During this time, it was brought to your attention that 3D printing is not necessary (although it would be nice). At this point, Sam stopped working on the design and we began imagining alternative solutions. We could have used a piece of wood, but decided that plexi-glass would work best. I went to the Home Depot to buy the plexi-glass, velcro, and black spray paint. I forgot these items for the meeting on Wednesday. We managed to do some lift tests, but our setup was very unstable and at around 50% the drone tipped over and damaged two of the propellers.  
+On Wednesday, Sam and I checked the drone for damage and rewired the ESC to the flight controller such that the motors A,B,C,D matched up with what Mission Planner was expecting. 
+
+![11_16_16](https://cloud.githubusercontent.com/assets/22061552/20632667/e835a100-b304-11e6-92fe-c62dc0b7009c.jpg)  
+  
+![11_14_16](https://cloud.githubusercontent.com/assets/22061552/20632668/e835f4fc-b304-11e6-87d5-52a2e7e2289c.jpg)  
+
 ## Week of 11-9-2016  
 This week saw a very productive Monday. Diego is just one step away from finishing the back end, Sam created the holster plate, and I was able to begin writing the report. Sam and I completed our reimbursement paper work. Sam was out on Wednesday and another one of my classes had been canceled so Diego and I decided not to meet. I came in on my own time on Friday and discovered the 3D printing measurement were off. I intending to correct them myself by downloading Sketch Up, but the application doesn't launch on my laptop, doesn't crash, doesn't give terminal output, and I can't seem to find any type of log file. I don't know what the problem is. Hopefully Sam can make the necessary corrections next week.  
-
+![11_7_16](https://cloud.githubusercontent.com/assets/22061552/20632669/e8366414-b304-11e6-9d1e-d122aa1c6400.jpg)  
+  
 ## Week of 11-2-2016  
 This week, I worked more with mission planner and the control side of things. I read about the various flight modes, figured out how to solve the "Switch Error" that sometimes appears, and helped Sam measure for 3D printing. On Monday, I could control the drone with the Turnigy 9x transmitter and the stick output showed up in mission planner. On Wednesday, I could still control the drone, but he stick levels just werent' showing up in Mission Planner. I don't know if this will be a problem or not.  
 ![11_2_16](https://cloud.githubusercontent.com/assets/22061552/20009643/48f8d9dc-a273-11e6-90f7-dae3b7088b04.jpg)  
