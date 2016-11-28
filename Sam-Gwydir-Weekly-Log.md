@@ -1,23 +1,37 @@
 # Week of 20161202
 # Week of 20161125
 ## Meeting 20161125
+
+
 - 11 inch lift tests
 - 11 inch props provide enough lift but now we have 12 inch props
 - 12 inch props are better for lifting and we have replacements
+
+
 # Week of 20161118
 ## Meeting 20161116
+
+
 - lift test
 - Disaster
+
+
 ## Meeting 20161116
+
 - Fix motor directions
+
 # Week of 20161111
 ## Meeting 20161111
+
 - Work on 3D object design
 - .spf files are hard to generate
+
 # Week of 20161104
 ## Meeting 20161102
+
 - Measure for 3D printing
 - Buy Better Calipers
+
 # Week of 20161030
 ## Meeting 20161031
 
