@@ -1,3 +1,9 @@
+## Week of 11-30-2016  
+This week is crunch time. On Monday, Sam and I had a relatively short meeting but we were able to attach most of the parts to the drone. I spent a good amount of time making sure not to crack the plate this time. I used tape on the plate as well as progressively larger bits to make the necessary holes.
+![Holster_plate](https://cloud.githubusercontent.com/assets/22061552/20707628/caf0db1a-b5f1-11e6-959e-2a73351dd230.jpg)  
+Diego says he has finished the backend.  
+![11_28_16]( https://cloud.githubusercontent.com/assets/22061552/20707629/caf118e6-b5f1-11e6-9c95-36788b8cd7b8.jpg)  
+   
 ## Week of 11-23-2016  
 This week we only had one meeting. My main concern was cutting the holster plate, Sam wanted to do more lift tests, and Diego worked on the back end. As soon as I got to lab on Monday I went upstairs to cut the plexi-glass to the appropriate size. However, since I was using a hand saw I applied to much force and simply cracked the plate. The plate could've been cut with scissors. In response to breaking the plate, Sam volunteered to cut a new one (with a better saw) over the Thanksgiving break. Even though the initial try was a failure, the size, weight, and flexibility of this holster plate are superior to our 3D printed solution. We then conducted lift measurements by flipping the blades upside down and reversing the direction of the motors so we could measure a downward force. The results are shown below.   
 ![11_21_16](https://cloud.githubusercontent.com/assets/22061552/20632670/e836b4f0-b304-11e6-97f6-dcb9fd3f745c.jpg)  
