@@ -3,7 +3,8 @@ This week Sam will design the plate we need and hopefully the request will be fu
 Sam was out for a conference in the later part of the week and Diego and Regan agreed to work remotely. Therefore we only had one team meeting this week.  
     
 ## Accomplishments This Period  
-Diego designed a python script that will be run from within mission planner. This script will change the flying mode to Guided and set the necessary way points which have successfully been received via socket from the front end NodeJS code. Sam and Regan submitted their reimbursement paper work. Sam completed the design for the 3D plate and submitted the request to the TA to be fulfilled. The request was fulfilled, but the part's dimensions are incorrect. We will have to redesign and reprint next week.
+Diego designed a python script that will be run from within mission planner. This script will change the flying mode to Guided and set the necessary way points which have successfully been received via socket from the front end NodeJS code. Sam and Regan submitted their reimbursement paper work. Sam completed the design for the 3D plate and submitted the request to the TA to be fulfilled. The request was fulfilled, but the part's dimensions are incorrect. We will have to redesign and reprint next week.  
+![3Dprinting](https://cloud.githubusercontent.com/assets/22061552/20707630/caf17a8e-b5f1-11e6-878b-850739e7fddf.jpg)  
   
 ## Plans for Next Week  
 Redesign and reprint the plate. This plate is preventing further testing. Diego will complete the back end. Hopefully testing will begin next week.
