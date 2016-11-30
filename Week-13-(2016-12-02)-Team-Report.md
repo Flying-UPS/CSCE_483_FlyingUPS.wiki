@@ -4,6 +4,7 @@ The deadline for the project is approaching so this week will see a lot more act
 ## Accomplishments This Period  
 Diego completes backend, still needs testing (11-28-16)  
 All parts attached to drone (11-30-16)  
+Lots of flight testing done (11-30-16)  
   
 ## Plans for Next Week  
 Next week will be spent finishing whatever needs to be finished. Diego will be tweaking backend, Regan will tweak Mission Planner parameters, and Sam will carry out most of the flight testing. All three members will have to contribute to making a demonstration video and the industry presentation. Also peer review 3 is due 12-9-16 at 5 p.m.  
@@ -18,7 +19,15 @@ We are behind schedule and it will take some extra effort these last 2 weeks to 
 Plexi-glass = $  
   
 ## Minutes    
-### Meeting   
+### Meeting (11-30-16)  
+Morning of - Regan attaches battery and box to underside of drone. Puts on cover.  
+  
+12:30 - Regan and Sam arrive in lab and pack up to meet Diego around Sam's apartment building to test flight.  
+  
+1:00 - All three members are hands on for flight testing. There is much confusion over the flight mode to be used and initially the pitch and roll orientations are switched. This issue occurred because the flight controller is pointed to the right instead of forward w.r.t the drone. This was fixed by setting the parameter in Mission Planner **AHRS_ORIENTATION = YAW90.** To summarize some flight modes:  
+1. Stabilize mode - Manual control, but self levels roll and pitch.  
+2. Alt Hold - Throttle is auto controlled to maintain altitude. Roll, Pitch, Yaw work as in stabilize mode.  
+3. Loiter - attempts to maintain current location, heading, and altitude. Can control manually, but when sticks are released the vehicle will slow to a stop and hold position.  
   
 ### Meeting (11-28-16)  
 Morning of - Sam drops of plexi-glass holster plate. Diego is out of town.    
