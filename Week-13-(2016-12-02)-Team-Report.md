@@ -27,7 +27,9 @@ Morning of - Regan attaches battery and box to underside of drone. Puts on cover
 1:00 - All three members are hands on for flight testing. There is much confusion over the flight mode to be used and initially the pitch and roll orientations are switched. This issue occurred because the flight controller is pointed to the right instead of forward w.r.t the drone. This was fixed by setting the parameter in Mission Planner **AHRS_ORIENTATION = YAW90.** To summarize some flight modes:  
 1. Stabilize mode - Manual control, but self levels roll and pitch.  
 2. Alt Hold - Throttle is auto controlled to maintain altitude. Roll, Pitch, Yaw work as in stabilize mode.  
-3. Loiter - attempts to maintain current location, heading, and altitude. Can control manually, but when sticks are released the vehicle will slow to a stop and hold position.  
+3. Loiter - attempts to maintain current location, heading, and altitude. Can control manually, but when sticks are released the vehicle will slow to a stop and hold position. A good GPS lock, low magnetic interference on the compass and low vibrations are all important in achieving good loiter performance.  
+  
+We have yet to achieve stable flight using the RC controller or a script. There was a lot of spinning, beeping, and jerking around, but we didn't feel confident enough to let it go and try to fly on its own.   
   
 ### Meeting (11-28-16)  
 Morning of - Sam drops of plexi-glass holster plate. Diego is out of town.    
