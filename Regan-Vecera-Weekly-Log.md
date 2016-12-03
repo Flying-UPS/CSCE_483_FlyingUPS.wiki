@@ -1,7 +1,10 @@
 ## Week of 11-30-2016  
-This week is crunch time. On Monday, Sam and I had a relatively short meeting but we were able to attach most of the parts to the drone. I spent a good amount of time making sure not to crack the plate this time. I used tape on the plate as well as progressively larger bits to make the necessary holes.
+This week is crunch time. On Monday, Sam and I had a relatively short meeting but we were able to attach most of the parts to the drone. I spent a good amount of time making sure not to crack the plate this time. I used tape on the plate as well as progressively larger bits to make the necessary holes.  
+  
+Diego says he has finished the backend. But it still needs to be tested. On Wednesday, I came in early to finish attaching all the parts to the drone. Around noon, we take the drone to Sam's apartment to do some testing. We carry out all the testing with someone (mostly Sam) holding the drone. It still seems very unstable and we don't feel comfortable letting it go.  
+  
+We planned to meet on Friday, but Sam decided to work on his backlogged ECEN 454 labs. I attempt the do some testing on my own in an open field near my house. I rerun he setup wizard and attach the rope to the left landing strut. I set the drone to loiter mode and arm it from mission planner. Upon arming the drone it immediately spirals upward with no control from the RC transmitter.
 ![Holster_plate](https://cloud.githubusercontent.com/assets/22061552/20707628/caf0db1a-b5f1-11e6-959e-2a73351dd230.jpg)  
-Diego says he has finished the backend. But it still needs to be tested. 
 ![11_28_16]( https://cloud.githubusercontent.com/assets/22061552/20707629/caf118e6-b5f1-11e6-9c95-36788b8cd7b8.jpg)  
    
 ## Week of 11-23-2016  
