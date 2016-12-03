@@ -3,7 +3,13 @@ This week is crunch time. On Monday, Sam and I had a relatively short meeting bu
   
 Diego says he has finished the backend. But it still needs to be tested. On Wednesday, I came in early to finish attaching all the parts to the drone. Around noon, we take the drone to Sam's apartment to do some testing. We carry out all the testing with someone (mostly Sam) holding the drone. It still seems very unstable and we don't feel comfortable letting it go.  
   
-We planned to meet on Friday, but Sam decided to work on his backlogged ECEN 454 labs. I attempt the do some testing on my own in an open field near my house. I rerun he setup wizard and attach the rope to the left landing strut. I set the drone to loiter mode and arm it from mission planner. Upon arming the drone it immediately spirals upward with no control from the RC transmitter.
+We planned to meet on Friday, but Sam decided to work on his backlogged ECEN 454 labs. I attempt the do some testing on my own in an open field near my house. I rerun he setup wizard and attach the rope to the left landing strut. I set the drone to loiter mode and arm it from mission planner. Upon arming the drone it immediately spirals upward with no control from the RC transmitter. I try to disarm in mission planner with no success then I turn off the RC transmitter and begin chasing the tether. The drone drifts North about 200 - 250 feet and crashes in a substation. Luckily there were workers present and I was able to recover the drone. Damage report and fixes:  
+* Front left motor twisted off center (Loosened motor, straighten, tighten)  
+* Wire exposed on black extender to front right motor (electrical tape fix)  
+* Box and battery misaligned (readjust them)  
+* Motor cap nut missing (bought 4 replacement lock nuts at Lowe's size = 6m)  
+* Back legs broken, one lost (temp fix with rubber bands)  
+  
 ![Holster_plate](https://cloud.githubusercontent.com/assets/22061552/20707628/caf0db1a-b5f1-11e6-959e-2a73351dd230.jpg)  
 ![11_28_16]( https://cloud.githubusercontent.com/assets/22061552/20707629/caf118e6-b5f1-11e6-9c95-36788b8cd7b8.jpg)  
    
