@@ -1,7 +1,7 @@
 ## Week of 11-30-2016  
 This week is crunch time. On Monday, Sam and I had a relatively short meeting but we were able to attach most of the parts to the drone. I spent a good amount of time making sure not to crack the plate this time. I used tape on the plate as well as progressively larger bits to make the necessary holes.
 ![Holster_plate](https://cloud.githubusercontent.com/assets/22061552/20707628/caf0db1a-b5f1-11e6-959e-2a73351dd230.jpg)  
-Diego says he has finished the backend.  
+Diego says he has finished the backend. But it still needs to be tested. 
 ![11_28_16]( https://cloud.githubusercontent.com/assets/22061552/20707629/caf118e6-b5f1-11e6-9c95-36788b8cd7b8.jpg)  
    
 ## Week of 11-23-2016  
