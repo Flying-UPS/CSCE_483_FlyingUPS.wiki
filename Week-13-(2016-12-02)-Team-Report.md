@@ -19,6 +19,9 @@ We are behind schedule and it will take some extra effort these last 2 weeks to 
 Plexi-glass = $  
   
 ## Minutes    
+### Field Testing (12-2-16)  
+Regan took the drone to do some testing. He installed the spacers and used the vibration reducting foam that game with the pixhawk kit. The intention was to test a way point file and see if the drone navigated accordingly. Upon getting to the field, he goes through the setup wizard yet again, ties a rope to the back left landing strut and sets the drone to Loiter mode. Upon arming the drone immediately began to spiral out of control upward. Disarming from mission planner was unsuccessful, turning off the radio transmitter didn't help, and the drone crashed on the other side of a restricted area. Luckily, Regan was able to recover the drone and the damage was only moderate. The rear legs broke off and one was lost. One of the lock nuts that held the propellers onto the front right motor was also lost. All the electronic components seem to be securely in place with no damage. Some of the wiring was exposed on the black lead of the front right motor. Regan bought replacement lock nuts, realigned a crooked motor, taped the black lead with electrical tape, repositioned the box, and temporarily fixed the back legs with rubber bands (this will keep the struts from dangling freely). More testing will be done tomorrow.  
+  
 ### Meeting (11-30-16)  
 Morning of - Regan attaches battery and box to underside of drone. Puts on cover.  
   
