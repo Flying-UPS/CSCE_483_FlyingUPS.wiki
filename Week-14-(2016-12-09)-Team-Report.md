@@ -20,6 +20,7 @@ Graduate.
 ## Minutes  
 ### Meeting   
   
-### Meeting
+### Meeting (12-5-16)  
+We met briefly at Sam's apartment today. We are having trouble connecting using the telemetry module. In addition, we epoxy the plexi glass to the roof supports so that the flight controller will stay in place even when the drone is upside down. 
 
 
