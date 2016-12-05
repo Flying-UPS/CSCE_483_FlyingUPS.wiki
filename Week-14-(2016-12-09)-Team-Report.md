@@ -21,6 +21,15 @@ Graduate.
 ### Meeting   
   
 ### Meeting (12-5-16)  
-We met briefly at Sam's apartment today. We are having trouble connecting using the telemetry module. In addition, we epoxy the plexi glass to the roof supports so that the flight controller will stay in place even when the drone is upside down. 
+We met briefly at Sam's apartment today. We are having trouble connecting using the telemetry module. In addition, we epoxy the plexi glass to the roof supports so that the flight controller will stay in place even when the drone is upside down. ESC programmed as follows:
+Brake: OFF  
+Battery Type: Li-xx  
+Cut Off Type: Soft Cut  
+Cut Off Voltage: Low  
+Start Mode: Very Soft  
+Timing Mode: High  
+Music: "ABC"  
+Governor Mode: OFF  
+
 
 
