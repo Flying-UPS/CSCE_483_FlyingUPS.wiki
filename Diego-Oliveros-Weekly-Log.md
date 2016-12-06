@@ -30,6 +30,7 @@ I was in Mexico this meeting, but I kept working on the back-end side. After the
 ### Week of 11/21
 #### 11/21 12:40 PM
 Next meeting is Thanksgiving, so we will not be meeting. The new propellers came in, so we continue to do load testing, now making sure that our drone is more stable. These tests are successful, showing that at 90% power, we have a lift of 8.9 lbs, close to 4 lbs more than the initial requirement. On my side, communication between Python and IronPython using sockets was a success. With a server on the Mission Planner and a server on the Online Web Interface, the Python Client can communicate with the Online Web Interface through SocketIO and with the Mission Planner using plain sockets. Next step is giving the instructions to fly to the new destination to the Mission Planner.
+* Thoughts: I am concerned that we have not tested flight yet. I have been too busy doing the software side that I haven't been keeping track of how close we are to the deadline. After what happened with the propellers, I am starting to get worried about the stability of the drone in mid-flight.
 ### Week of 11/14
 #### 11/16 12:40 PM
 Sam and Regan check for damages after what happened last meeting. It seems the motors were not in the correct positions. I am still working on socket communication. Sockets are successful in two different Python processes, but I am testing other solutions which would be optimal if they were to work with IronPython. No luck yet.
@@ -65,7 +66,7 @@ This meeting was spent working on the CDR since the deadline is coming up. I wor
 We connected the battery to the ESC and soldered it. We also kept working on the CDR report and presentation. I tested connecting the flight controller to the Mission Planner on my laptop via a telemetry and it connected successfully.
 #### 10/13 12:40 PM
 We gave the CDR presentation.
-* Notes: Andrew's absence has not slowed us too much, and by this point we have adapted quite well as a three-member team.
+# Thoughts: Andrew's absence has not slowed us too much, and by this point we have adapted quite well as a three-member team. I believe we can still easily succeed if we keep working together as a team.
 ### Week of 10/03
 #### 10/03 12:40 PM
 This week we will only meet once since we are waiting on the arrival of the parts purchased last week. Andrew has not returned, and Dr. Song informed us he will most likely not be coming back this semester. All of Andrew's tasks have been redistributed between us. I will be doing the front-end and back-end side of the project, meaning I will be making all software related work on the project. We started mounting the parts on the drone.
@@ -74,7 +75,6 @@ This week we will only meet once since we are waiting on the arrival of the part
 There were a couple of sections missing in the report, mainly the software side and the approach for design validation. Sam revised the design validation and I wrote a couple of paragraphs for the software side. Regan and Sam researched a bit more about what we would be needing and made some extra necessary purchases. This included a programming card for the ESC, some cable adapters, a battery monitor, and bullet extenders.
 #### 09/26 12:40 PM
 Andrew has been feeling sick since last week. He is now in the hospital. The ordered pieces have yet to arrive. We are starting to prepare for the Critical Design Review with a template and a TODO list. We have been doing research on the different parts of the drone that we'll be using. I'm researching how to manage the communication between the drone and the Mission Planner via telemetry. Sam and Regan have been researching how to put the drone together, including the layout, wiring, and other calculations that will be required to ensure the drone can carry 5 lbs.
-
 ### Week of 09/19
 #### 09/21 12:40 PM
 Working on the proposal report. Regan has calculated the weight of the drone, which we will need to measure the amount of power our motors will require. The motors, ESC, and Battery have all been ordered.
