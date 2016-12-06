@@ -15,6 +15,35 @@ Phone number: 979-224-2304
 Email address: doliveros@tamu.edu  
 
 ## Meeting notes
+### Week of 12/05
+#### 12/05 12:40 PM
+Weather conditions have prevented us from testing flight. However, we did find a window of opportunity today. The only problem: The telemetry is no longer operational. The few times we have been able to get a signal has been very short-lived. We are not able to test flight anymore.
+### Week of 11/28
+#### 12/03 12:40 PM
+We meet up at Sam's house again to assess the damage and to plan the next steps. The motors still work perfectly, but we are having plenty of problems trying to connect via telemetry. Sometimes it works, and other times it will time out. It could have been because of yesterday's crash, but we are not sure. After our meeting, I took the drone home to do the final tests on the back-end communication. The Mission Planner successfully updates the Drone's waypoint when the online web interface receives new instructions, and the online web interface's map gets updated every five seconds with the current drone's location. The software side of the project is a success. If only the drone was able to fly, the project would have been completed.
+#### 12/02 12:40 PM
+Sam has to complete a lab, so we decide to not have a formal meeting. We agree on having Regan take the drone to perform some flight tests on an open field by his house. This does not end well, since as soon as the drone is armed, it takes off uncontrollably. Neither the RC controller or the Mission Planner have any effect on it, and so it crashes down. Although there was some external damage, no internal component was damaged.
+#### 11/30 12:40 PM
+We go to Sam's apartment to test flight. Sam is holding the drone while we try to stabilize it using the controller and testing out the different modes that the Mission Planner provides. It is very unstable. In one of the tests, the drone loses control and flips over. No major damage was done.
+#### 11/28 12:40 PM
+I was in Mexico this meeting, but I kept working on the back-end side. After the successful communication between our online web interface and the Mission planner, I am working on requesting the drone's location from the Mission Planner so that the online web interface can draw it on the map. My implementation works, but since I don't have access to the drone, it shows up as 0's for both the latitude and longitude. This request is sent every five seconds. I will do more testing once I have access to the drone. Sam and Regan are working on attaching all parts to the drone.
+### Week of 11/21
+#### 11/21 12:40 PM
+Next meeting is Thanksgiving, so we will not be meeting. The new propellers came in, so we continue to do load testing, now making sure that our drone is more stable. These tests are successful, showing that at 90% power, we have a lift of 8.9 lbs, close to 4 lbs more than the initial requirement. On my side, communication between Python and IronPython using sockets was a success. With a server on the Mission Planner and a server on the Online Web Interface, the Python Client can communicate with the Online Web Interface through SocketIO and with the Mission Planner using plain sockets. Next step is giving the instructions to fly to the new destination to the Mission Planner.
+### Week of 11/14
+#### 11/16 12:40 PM
+Sam and Regan check for damages after what happened last meeting. It seems the motors were not in the correct positions. I am still working on socket communication. Sockets are successful in two different Python processes, but I am testing other solutions which would be optimal if they were to work with IronPython. No luck yet.
+#### 11/14 12:40 PM
+After fixing the direction of the propellers, we began performing load-tests. However, the drone was very unstable, causing it to fall and damage two of the propellers. More propellers have been ordered. I am still working on the back-end, doing some tests for socket communication between Python processes.
+### Week of 11/7
+#### 11/7 12:40 PM
+Now that the communication between NodeJS and Python works, I have been working on getting Google Maps to run on NodeJS. It was a little more complicated than I expected, but using Express.io I managed to create the website fully on NodeJS. After that, I set it up so that when the form with the coordinates is sent, it sends out a message through SocketIO to the Python client, successfully displaying it. The next step is to transfer this information to IronPython. I'm planning on using normal sockets for that. We will only have one meeting this week since Sam will be in a conference on the next meeting, so we agreed on working remotely on that meeting. The plate that Sam and Regan designed does not fit the drone.
+### Week of 10/31
+#### 10/31 12:40 PM
+I started work on the back-end development of the software side. I am looking into NodeJS, since I'm planning on sending the information obtained from the Google Maps API to the Mission Planner. The Mission Planner is capable of running scripts in IronPython. However, there is very little documentation on how to control the drone's missions in this mode. Regan bought a scale, so Regan and Sam started working on testing the load and the power of the drone's motors.
+#### 11/02 12:40 PM
+The communication between the NodeJS server and Python was successful. I used SocketIO to open a connection between these two languages since both have a SocketIO package. Sadly, SocketIO does not work on the Mission Planner, so I will have to figure out a different way to send the information between Python and IronPython. Sam and Regan started designing the 3D printed plate which we want to put over the components to prevent damage to them. Regan's drawing of this plate is as follows:  
+![](https://cloud.githubusercontent.com/assets/22061552/20009640/48f68240-a273-11e6-9ddb-125794932f18.jpg)  
 ### Week of 10/24
 #### 10/24 12:40 PM
 Today we tested the motors with the propellers attached. We put the drone in the middle of the room and weighted it down so it wouldn't move. Using the Mission Planner, we tested each motors at different power inputs, up to 60% since we thought any more would be dangerous to test indoors. Sam and Regan then started planning the layout of the drone. I started working on the front-end of the online web interface.
