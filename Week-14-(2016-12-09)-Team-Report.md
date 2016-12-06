@@ -30,6 +30,8 @@ Start Mode: Very Soft
 Timing Mode: High  
 Music: "ABC"  
 Governor Mode: OFF  
+  
+Oddly enough now the ESC plays two songs at the same time on boot up. Regardless, Regan took the drone home and reuploaded the firmware to both telemetry modules. This appears to be a working solution.  
 
 
 
