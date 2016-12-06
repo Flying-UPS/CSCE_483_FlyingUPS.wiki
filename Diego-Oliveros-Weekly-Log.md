@@ -30,7 +30,7 @@ I was in Mexico this meeting, but I kept working on the back-end side. After the
 ### Week of 11/21
 #### 11/21 12:40 PM
 Next meeting is Thanksgiving, so we will not be meeting. The new propellers came in, so we continue to do load testing, now making sure that our drone is more stable. These tests are successful, showing that at 90% power, we have a lift of 8.9 lbs, close to 4 lbs more than the initial requirement. On my side, communication between Python and IronPython using sockets was a success. With a server on the Mission Planner and a server on the Online Web Interface, the Python Client can communicate with the Online Web Interface through SocketIO and with the Mission Planner using plain sockets. Next step is giving the instructions to fly to the new destination to the Mission Planner.
-* Thoughts: I am concerned that we have not tested flight yet. I have been too busy doing the software side that I haven't been keeping track of how close we are to the deadline. After what happened with the propellers, I am starting to get worried about the stability of the drone in mid-flight.
+# Thoughts: I am concerned that we have not tested flight yet. I have been too busy doing the software side that I haven't been keeping track of how close we are to the deadline. After what happened with the propellers, I am starting to get worried about the stability of the drone in mid-flight.  
 ### Week of 11/14
 #### 11/16 12:40 PM
 Sam and Regan check for damages after what happened last meeting. It seems the motors were not in the correct positions. I am still working on socket communication. Sockets are successful in two different Python processes, but I am testing other solutions which would be optimal if they were to work with IronPython. No luck yet.
@@ -122,7 +122,7 @@ Extra features that we discussed:
 * If we have time, have some sort of obstacle avoidance    
 
 Materials needed:  
-* Motors, one for each rotor blade  * 
+* Motors, one for each rotor blade  
 * Rotor blades, we currently have 4 but might use 6 for more carrying capacity  
 * Motor control  
 * Frame  
