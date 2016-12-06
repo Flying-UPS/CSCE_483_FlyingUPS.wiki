@@ -14,9 +14,42 @@ Email address: regan.vecera@tamu.edu
 Phone number: 979-224-2304  
 Email address: doliveros@tamu.edu  
 
-Parts lists, specs, and costs will be decided next week. Individual research is being done on each of these.
-
 ## Meeting notes
+### Week of 10/24
+#### 10/24 12:40 PM
+Today we tested the motors with the propellers attached. We put the drone in the middle of the room and weighted it down so it wouldn't move. Using the Mission Planner, we tested each motors at different power inputs, up to 60% since we thought any more would be dangerous to test indoors. Sam and Regan then started planning the layout of the drone. I started working on the front-end of the online web interface.
+#### 10/26 12:40 PM
+Regan worked on installing a back light for the RC transmitter, since the screen was too dark. Sam was researching about 3D printing. I finished the front end using the Google Maps API, which is extremely useful and helpful for developers since it has tons of tutorials online. The user can click on the map to input an address, or he can also input an actual address into an input box. When the form is sent, the Google Maps API translates the address into coordinates, which I'm planning to send to the Mission Planner to indicate the travel location of the drone. A picture of the online web interface is shown here:  
+
+### Week of 10/17
+#### 10/19 12:40 PM
+Sam was away at an interview. I worked on fixing the connection that had came off on one of the motors. By the end of the meeting, all motors were spinning successfully. Regan took plenty of measurements of the drone. Here are the pictures he took of his drawings:  
+![](https://cloud.githubusercontent.com/assets/22061552/19620158/3134ddfa-983c-11e6-94fd-92d388ba70f2.jpg)  
+![](https://cloud.githubusercontent.com/assets/22061552/19620159/3135619e-983c-11e6-96f4-546606d5eeec.jpg)  
+#### 10/17 12:40 PM
+After connecting the flight controller to the computer via telemetry, we were able to arm it using the Mission Planner. However, motors don't spin. One of the motor's cables came off. The outcome of this meeting was that we should download different software other than the Mission Planner to try to connect to the drone. We also changed each individual person's goals to focus more on what we will do. I started doing research on a client-server interface, and started thinking about how I would let a user control the drone via an online web app. Regan began working on the flight controller and took plenty of measurements for the layout of the drone. Sam will be researching Solid Works so that we can 3D print something.
+### Week of 10/10
+#### 10/10 12:40 PM
+This meeting was spent working on the CDR since the deadline is coming up. I worked on the introduction, updates to proposed design, software module specification, and preliminary results. Sam completed the validation and testing procedures, as well as the hardware module specification. Regan created new PERT and Gantt charts. Regan also programmed the ESC.
+#### 10/12 12:40 PM
+We connected the battery to the ESC and soldered it. We also kept working on the CDR report and presentation. I tested connecting the flight controller to the Mission Planner on my laptop via a telemetry and it connected successfully.
+#### 10/13 12:40 PM
+We gave the CDR presentation.
+* Notes: Andrew's absence has not slowed us too much, and by this point we have adapted quite well as a three-member team.
+### Week of 10/03
+#### 10/03 12:40 PM
+This week we will only meet once since we are waiting on the arrival of the parts purchased last week. Andrew has not returned, and Dr. Song informed us he will most likely not be coming back this semester. All of Andrew's tasks have been redistributed between us. I will be doing the front-end and back-end side of the project, meaning I will be making all software related work on the project. We started mounting the parts on the drone.
+### Week of 09/26
+#### 09/28 12:40 PM
+There were a couple of sections missing in the report, mainly the software side and the approach for design validation. Sam revised the design validation and I wrote a couple of paragraphs for the software side. Regan and Sam researched a bit more about what we would be needing and made some extra necessary purchases. This included a programming card for the ESC, some cable adapters, a battery monitor, and bullet extenders.
+#### 09/26 12:40 PM
+Andrew has been feeling sick since last week. He is now in the hospital. The ordered pieces have yet to arrive. We are starting to prepare for the Critical Design Review with a template and a TODO list. We have been doing research on the different parts of the drone that we'll be using. I'm researching how to manage the communication between the drone and the Mission Planner via telemetry. Sam and Regan have been researching how to put the drone together, including the layout, wiring, and other calculations that will be required to ensure the drone can carry 5 lbs.
+
+### Week of 09/19
+#### 09/21 12:40 PM
+Working on the proposal report. Regan has calculated the weight of the drone, which we will need to measure the amount of power our motors will require. The motors, ESC, and Battery have all been ordered.
+#### 09/19 12:40 PM
+All team members are working on the proposal, each with their own assigned tasks, as well as the presentation. We must have the presentation ready by Wednesday. I'm working on the software side of both the proposal presentation and report. On the report, I'll be working on the executive summary, introduction, needs statement, and goals and objectives. Sam will write about the design constraints and feasibility, as well as the alternate solutions, design validation, and hardware. Regan is also working on the hardware, as well as the PERT and Gantt charts. Andrew is working on the social, environmental, and economic analysis portions of the report.
 ### Week of 09/12
 #### 09/14 12:40 PM
 This meeting was mostly spent working on the proposal individually but together. 
