@@ -20,7 +20,8 @@ Email address: doliveros@tamu.edu
 Today we tested the motors with the propellers attached. We put the drone in the middle of the room and weighted it down so it wouldn't move. Using the Mission Planner, we tested each motors at different power inputs, up to 60% since we thought any more would be dangerous to test indoors. Sam and Regan then started planning the layout of the drone. I started working on the front-end of the online web interface.
 #### 10/26 12:40 PM
 Regan worked on installing a back light for the RC transmitter, since the screen was too dark. Sam was researching about 3D printing. I finished the front end using the Google Maps API, which is extremely useful and helpful for developers since it has tons of tutorials online. The user can click on the map to input an address, or he can also input an actual address into an input box. When the form is sent, the Google Maps API translates the address into coordinates, which I'm planning to send to the Mission Planner to indicate the travel location of the drone. A picture of the online web interface is shown here:  
-
+![](https://github.com/Flying-UPS/CSCE_483_FlyingUPS/blob/master/Pictures/online_web_interface.PNG)  
+This meeting we also went out to buy a very useful box, which we will use as the container of the drone.
 ### Week of 10/17
 #### 10/19 12:40 PM
 Sam was away at an interview. I worked on fixing the connection that had came off on one of the motors. By the end of the meeting, all motors were spinning successfully. Regan took plenty of measurements of the drone. Here are the pictures he took of his drawings:  
