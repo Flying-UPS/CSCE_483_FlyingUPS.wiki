@@ -21,7 +21,7 @@ Graduate.
 ### Meeting  (12-6-16)  
 We met briefly in lab to demonstrate what we have accomplished so far. Diego's software appears to be working, it just needs a reliable GPS signal. Most of the day was spent testing flight. Regan operated the RC controller, while Sam and Diego held the drone. Currently the drone still wants to spin to the right no matter what we do. We have tried different flight modes and changing various YAW parameters, but with no success yet. A motor test seems to provide even lift once all the motors have fired. Regan took the drone home and calibrated the ESC using the RC controller instead of the programming card. He looked through some of the YAW parameters on Mission Planner and found a few parameters of interest.  
 **AHRS_YAW_P = [0.1 0.4] Default=0.2** This controls the weight the compass or GPS has on the heading. A higher value means the heading will track the yaw source (GPS or compass) more rapidly.  
-**MNT_RC_IN_PAN = 0:Disabled 5:RC5 6:RC6 7:RC7 8:RC8** 0 for none, any other for the RC channel to be used to control pan (yaw) movements  
+**MNT_RC_IN_PAN = 0:Disabled 5:RC5 6:RC6 7:RC7 8:RC8** 0 for none, any other for the RC channel to be used to control pan (yaw) movements. This was set to 7 so that the Pit. Trim knob (top left of controller) could be used to adjust the yaw.  
   
 ### Meeting (12-5-16)  
 We met briefly at Sam's apartment today. We are having trouble connecting using the telemetry module. In addition, we epoxy the plexi glass to the roof supports so that the flight controller will stay in place even when the drone is upside down. ESC programmed as follows:  
