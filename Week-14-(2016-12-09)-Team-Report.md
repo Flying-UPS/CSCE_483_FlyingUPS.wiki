@@ -19,7 +19,9 @@ Graduate.
 ### Purchases
 
 
-## Minutes  
+## Minutes 
+### Meeting (12-7-16)  
+12:30 - Regan and Diego arrive at lab. They begin charging battery and discussing the presentation tomorrow. Diego also removes the motors from a previous drone project in anticipation of replacing all 4 motors. Regan begins taking notes and working on the presentation. 
 ### Meeting  (12-6-16)  
 We met briefly in lab to demonstrate what we have accomplished so far. Diego's software appears to be working, it just needs a reliable GPS signal. Most of the day was spent testing flight. Regan operated the RC controller, while Sam and Diego held the drone. Currently the drone still wants to spin to the right no matter what we do. We have tried different flight modes and changing various YAW parameters, but with no success yet. A motor test seems to provide even lift once all the motors have fired. Regan took the drone home and calibrated the ESC using the RC controller instead of the programming card. He looked through some of the YAW parameters on Mission Planner and found a few parameters of interest.  
 **AHRS_YAW_P = [0.1 0.4] Default=0.2** This controls the weight the compass or GPS has on the heading. A higher value means the heading will track the yaw source (GPS or compass) more rapidly.  
