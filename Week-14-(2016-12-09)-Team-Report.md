@@ -2,7 +2,9 @@
 It almost goes without saying, everything must be completed this week. Weather conditions have not been ideal for testing so we are behind on that task. We will have to do as much testing on possible on Monday in order to create the demo on Tuesday. If need be, we will have to perform more tests on Wednesday in order to have a complete and comprehensive report. All this week we will also be compiling the final report and presentation.  
    
 ## Accomplishments This Period  
-Regan created updated Gantt chart and block diagram (12-5-16)  
+Regan and Diego start on final report (12-6-16)  
+Lots of flight testing done (12-6-16)  
+  
  
 
 ## Plans for Next Week  
