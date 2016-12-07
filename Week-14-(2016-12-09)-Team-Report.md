@@ -23,7 +23,9 @@ We met briefly in lab to demonstrate what we have accomplished so far. Diego's s
 **AHRS_YAW_P = [0.1 0.4] Default=0.2** This controls the weight the compass or GPS has on the heading. A higher value means the heading will track the yaw source (GPS or compass) more rapidly.  
 **MNT_RC_IN_PAN = 0:Disabled 5:RC5 6:RC6 7:RC7 8:RC8** 0 for none, any other for the RC channel to be used to control pan (yaw) movements. This was set to 7 so that the Pit. Trim knob (top left of controller) could be used to adjust the yaw. 
   
-It appears that the ESC calibration may be off, the ESC is faulty, or one of the motors is faulty. Immediately after calibrating the ESC using the RC controller the motors go live for testing. Upon raising the throttle all the motors seemed to fire in unison except the front left motor which didn't spin at all (throttle tested to about 40%)   
+It appears that the ESC calibration may be off, the ESC is faulty, or one of the motors is faulty. Immediately after calibrating the ESC using the RC controller the motors go live for testing. Upon raising the throttle all the motors seemed to fire in unison except the front left motor which didn't spin at all (throttle tested to about 40%)  
+  
+"I max yaw was changed from 100 to 450" - Diego   
   
 ### Meeting (12-5-16)  
 We met briefly at Sam's apartment today. We are having trouble connecting using the telemetry module. In addition, we epoxy the plexi glass to the roof supports so that the flight controller will stay in place even when the drone is upside down. ESC programmed as follows:  
