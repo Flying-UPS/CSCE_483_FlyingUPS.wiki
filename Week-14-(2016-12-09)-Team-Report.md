@@ -6,6 +6,7 @@ Regan and Diego start on final report (12-6-16)
 Lots of flight testing done (12-6-16)  
 Motors replaced, much more stable flight (12-7-16)  
 Recorded application working (12-7-16)  
+Presentation (12-8-16)  
   
 ## Plans for Next Week  
 Graduate.  
@@ -23,7 +24,7 @@ Morning of - Sam adds slides about safety
   
 8:00 - 8:30 Regan arrives at lab and cleans up lab area.  
   
-8:30 - 10:45 All team members are present to discuss and make final revisions to the presentation as well as a practice run.  
+8:30 - 9:15 All team members are present to discuss and make final revisions to the presentation as well as a practice run.  
   
 9:15 Other teams start presenting in HRBB 303  
     
