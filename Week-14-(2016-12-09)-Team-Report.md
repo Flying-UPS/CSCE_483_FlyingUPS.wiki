@@ -15,11 +15,20 @@ Graduate.
 
 
 ### Teamwork
-
-### Purchases
-
-
+Every team member has been hands on for testing, contributing to the final presentation, and working on the final report. We will be submitting the final peer review by 5:00 p.m. on 12-9-16.  
+  
 ## Minutes 
+### Presentation (12-8-16)  
+Morning of - Sam adds slides about safety  
+  
+8:00 - 8:30 Regan arrives at lab and cleans up lab area.  
+  
+8:30 - 10:45 All team members are present to discuss and make final revisions to the presentation as well as a practice run.  
+  
+9:15 Other teams start presenting in HRBB 303  
+    
+10:45 Presentation time.  
+  
 ### Meeting (12-7-16)  
 12:30 - Regan and Diego arrive at lab. They begin charging battery and discussing the presentation tomorrow. Diego also removes the motors from a previous drone project in anticipation of replacing all 4 motors. Regan begins taking notes and working on the presentation. 
   
@@ -39,6 +48,8 @@ Graduate.
   
 9:00 - 9:50 Diego and Regan return to lab to create the telemetry demo. At first Diego is outside HRBB on Mission Planner and Regan tries to walk the drone all the way around, but the building itself blocks the signal. Next Diego walks in a straight line from the ground station and achieves much better range. Regan walks across the open quad field with the drone in hand while Diego is tracking it's movements from the ground station and using screen capture. Finally Diego captures the app sending a coordinate to Mission Planner and Mission Planner updating with the appropriate way point.  
   
+9:50 - 12:00 Team members all work on their individual contributions to the presentation. Regan creates the demo videos. Custodial staff cleans up blood.    
+    
 ### Meeting  (12-6-16)  
 We met briefly in lab to demonstrate what we have accomplished so far. Diego's software appears to be working, it just needs a reliable GPS signal. Most of the day was spent testing flight. Regan operated the RC controller, while Sam and Diego held the drone. Currently the drone still wants to spin to the right no matter what we do. We have tried different flight modes and changing various YAW parameters, but with no success yet. A motor test seems to provide even lift once all the motors have fired. Regan took the drone home and calibrated the ESC using the RC controller instead of the programming card. He looked through some of the YAW parameters on Mission Planner and found a few parameters of interest.  
 **AHRS_YAW_P = [0.1 0.4] Default=0.2** This controls the weight the compass or GPS has on the heading. A higher value means the heading will track the yaw source (GPS or compass) more rapidly.  
