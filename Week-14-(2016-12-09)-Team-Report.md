@@ -4,9 +4,9 @@ It almost goes without saying, everything must be completed this week. Weather c
 ## Accomplishments This Period  
 Regan and Diego start on final report (12-6-16)  
 Lots of flight testing done (12-6-16)  
+Motors replaced, much more stable flight (12-7-16)  
+Recorded application working (12-7-16)  
   
- 
-
 ## Plans for Next Week  
 Graduate.  
     
@@ -22,6 +22,23 @@ Graduate.
 ## Minutes 
 ### Meeting (12-7-16)  
 12:30 - Regan and Diego arrive at lab. They begin charging battery and discussing the presentation tomorrow. Diego also removes the motors from a previous drone project in anticipation of replacing all 4 motors. Regan begins taking notes and working on the presentation. 
+  
+12:30 - 2:30 Sam and Diego are primarily working on the presentation. Regan is trying to recalibrate and reflash the ESC. It seems successful, but the ESC emits all three songs at the same time upon successful arming. The spinning problem is still present even when the ESC programming goes live.  
+  
+2:30 - 3:30 Team lunch with exceptionally slow and questionable service at potato shack.  
+  
+3:30 - 5:00 Time spent looking for hex wrench to replace motors. This includes a trip to Sam's house followed by a trip to Sears.  
+  
+5:00 - 6:00 All three are hands on to replace the motors in the Sears parking lot. There is a small amount of rain coming down and telemetry module is in lab so we pack up and return to lab.  
+  
+6:00 - 7:00 We perform flight tests in a parking lot. Stabilize mode works well, but the drone still wants to drift a little bit. It is very sensitive to the controls. After a crash, the GPS came loose. We bring the drone back inside to hot glue the GPS back into position and to do some more flight testing. We try to run an auto tune feature, but stop mid way through for the safety of others in lab.  
+  
+7:00 - 7:10 Regan uses the controller to set the drone to Alt Hold mode and eases off the throttle. Alt Hold isn't very responsive to user inputs. This lack of control caused the drone to cut Sam twice on the left side of his nose and on the right side of his right hand as he was trying to stabilize it.  
+  
+7:10 - 8:45 All three team members go to the Emergency Room. After a small amount of paperwork and trouble getting Sam's insurance verified the nurse "recommended" that we just get super glue, neosporin, rubbing alcohol, and some band-aids.  
+  
+9:00 - 9:50 Diego and Regan return to lab to create the telemetry demo. At first Diego is outside HRBB on Mission Planner and Regan tries to walk the drone all the way around, but the building itself blocks the signal. Next Diego walks in a straight line from the ground station and achieves much better range. Regan walks across the open quad field with the drone in hand while Diego is tracking it's movements from the ground station and using screen capture. Finally Diego captures the app sending a coordinate to Mission Planner and Mission Planner updating with the appropriate way point.  
+  
 ### Meeting  (12-6-16)  
 We met briefly in lab to demonstrate what we have accomplished so far. Diego's software appears to be working, it just needs a reliable GPS signal. Most of the day was spent testing flight. Regan operated the RC controller, while Sam and Diego held the drone. Currently the drone still wants to spin to the right no matter what we do. We have tried different flight modes and changing various YAW parameters, but with no success yet. A motor test seems to provide even lift once all the motors have fired. Regan took the drone home and calibrated the ESC using the RC controller instead of the programming card. He looked through some of the YAW parameters on Mission Planner and found a few parameters of interest.  
 **AHRS_YAW_P = [0.1 0.4] Default=0.2** This controls the weight the compass or GPS has on the heading. A higher value means the heading will track the yaw source (GPS or compass) more rapidly.  
