@@ -26,9 +26,11 @@ Morning of - Sam adds slides about safety
   
 8:30 - 9:15 All team members are present to discuss and make final revisions to the presentation as well as a practice run.  
   
-9:15 Other teams start presenting in HRBB 303  
+9:15 - Other teams start presenting in HRBB 303  
     
-10:45 Presentation time.  
+10:45 - Presentation time.  
+  
+Later that day - All team members agree to work on the final report remotely.  
   
 ### Meeting (12-7-16)  
 12:30 - Regan and Diego arrive at lab. They begin charging battery and discussing the presentation tomorrow. Diego also removes the motors from a previous drone project in anticipation of replacing all 4 motors. Regan begins taking notes and working on the presentation. 
