@@ -1,3 +1,5 @@
+## Week of 12-7-2016  
+Diego confirms the app is working when he takes the drone home on Sunday. On Monday, we
 ## Week of 11-30-2016  
 This week is crunch time. On Monday, Sam and I had a relatively short meeting but we were able to attach most of the parts to the drone. I spent a good amount of time making sure not to crack the plate this time. I used tape on the plate as well as progressively larger bits to make the necessary holes.  
   
