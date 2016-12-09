@@ -1,5 +1,9 @@
 ## Week of 12-7-2016  
-Diego confirms the app is working when he takes the drone home on Sunday. On Monday, we
+### (12-6-16)  
+
+### (12-5-16)  
+Diego confirms the app is working when he takes the drone home on Sunday. On Monday, we meet at Sam's house to do testing. The weather outside is misty and not good for drone flying. We stay in Sam's apartment and troubleshoot the telemetry b/c it connects only about 10% of the time. We are unable to determine the exact cause of this problem, so I take the drone home to do some troubleshooting myself. We also epoxy the holster plate the the cover supports so that it won't slip when turned upside down. Later that night, I reprogram the ESC and now it plays two songs at one time. I also calibrate the ESC using the remote control to set the minimum and maximum throttle. After that step is completed, the motors go live for testing. Upon testing I notice that the front left motor doesn't spin when given the same amount of power as the other three and begin to isolate the issue.  
+  
 ## Week of 11-30-2016  
 This week is crunch time. On Monday, Sam and I had a relatively short meeting but we were able to attach most of the parts to the drone. I spent a good amount of time making sure not to crack the plate this time. I used tape on the plate as well as progressively larger bits to make the necessary holes.  
   
