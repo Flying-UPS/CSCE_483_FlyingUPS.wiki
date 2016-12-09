@@ -1,23 +1,16 @@
 # Information
-## Reference Materials
-Contact information:  
-### Andrew Kirfman
-Phone number: 214-448-8654  
-Email address: andrew.kirfman@tamu.edu  
-### Sam Gwydir
-Phone number: 713-446-0367  
-Email address: sam@samgwydir.com  
-### Regan Vecera
-Phone number: 979-966-3313  
-Email address: regan.vecera@tamu.edu  
-### Diego Oliveros
-Phone number: 979-224-2304  
-Email address: doliveros@tamu.edu  
-
 ## Meeting notes
+### Final Thoughts:
+Even though we were not successful in completing the project, I believe that we made very good progress, considering our bad luck. After losing a member, not much had changed since the three of us were able to work together in a very efficient manner, but we did lose a lot of time trying to figure out what was wrong with the drone's flight (which was the motors). Then we lost more time figuring out why the drone would sometimes connect and other times not connect (which was the telemetry). Then we lost about four days because of rain. Then we had that final accident with Sam. However, there are things we could have done differently, and what matters the most is that we all learnt from this experience.
 ### Week of 12/05
+#### 12/08 09:15 AM
+Presentation went smoothly. It went much better than we anticipated, and we are all proud of our work.
+#### 12/07 12:40 PM
+Today was our longest meeting so far. We did made a lot of progress, though, and we are ready to present for tomorrow. In the morning I decided we should try different motors, so we took off four motors of a previous drone. However, we were missing one tool to take out the previous motors, so we had to go buy it. After replacing all four motors, the drone seems to be much more stable. However, leaving the drone to be fully controlled by the Mission Planner is incredibly scary, since the drone almost crashed into me and Regan. After the crash, the GPS came loose, so we went back into the lab to glue it back together. While performing more tests, and after plenty of warnings from me to go outside instead of testing in lab, Sam got into an accident. The Mission Planner mode, Alt-Hold, tries to hold altitude, but since Sam was holding it down, it got really confused and decided it didn't want none of that, so it lost control and went straight to Sam's face, cutting him on the nose, pinkie finger, and forearm. We had to take him to the emergency room, which stopped our willingness to keep testing flight. After leaving Sam in his house, me and Regan went outside to make a video of what we had so far to show in the presentation. We showed the map's capabilities to track the drone's position, and the ability to send coordinates to the Mission Planner to create a new waypoint.
+#### 12/06 12:40 PM
+We changed the telemetry, so we're again able to test flight. However, the drone keeps trying to spin right. Sam says it's a software issue, but I believe it to be a hardware issue. There is something wrong with some of the pieces. Recalibrating the ECS does not seem to change much. 
 #### 12/05 12:40 PM
-Weather conditions have prevented us from testing flight. However, we did find a window of opportunity today. The only problem: The telemetry is no longer operational. The few times we have been able to get a signal has been very short-lived. We are not able to test flight anymore.
+Weather conditions have prevented us from testing flight. However, we did find a window of opportunity today. The only problem: The telemetry is no longer operational. The few times we have been able to get a signal has been very short-lived. We are not able to test flight today. Also, for some reason the ESC plays two songs at the same time now. Weird.
 ### Week of 11/28
 #### 12/03 12:40 PM
 We meet up at Sam's house again to assess the damage and to plan the next steps. The motors still work perfectly, but we are having plenty of problems trying to connect via telemetry. Sometimes it works, and other times it will time out. It could have been because of yesterday's crash, but we are not sure. After our meeting, I took the drone home to do the final tests on the back-end communication. The Mission Planner successfully updates the Drone's waypoint when the online web interface receives new instructions, and the online web interface's map gets updated every five seconds with the current drone's location. The software side of the project is a success. If only the drone was able to fly, the project would have been completed.
@@ -30,7 +23,7 @@ I was in Mexico this meeting, but I kept working on the back-end side. After the
 ### Week of 11/21
 #### 11/21 12:40 PM
 Next meeting is Thanksgiving, so we will not be meeting. The new propellers came in, so we continue to do load testing, now making sure that our drone is more stable. These tests are successful, showing that at 90% power, we have a lift of 8.9 lbs, close to 4 lbs more than the initial requirement. On my side, communication between Python and IronPython using sockets was a success. With a server on the Mission Planner and a server on the Online Web Interface, the Python Client can communicate with the Online Web Interface through SocketIO and with the Mission Planner using plain sockets. Next step is giving the instructions to fly to the new destination to the Mission Planner.
-# Thoughts:  
+### Thoughts:  
 I am concerned that we have not tested flight yet. I have been too busy doing the software side that I haven't been keeping track of how close we are to the deadline. After what happened with the propellers, I am starting to get worried about the stability of the drone in mid-flight.  
 ### Week of 11/14
 #### 11/16 12:40 PM
@@ -67,7 +60,7 @@ This meeting was spent working on the CDR since the deadline is coming up. I wor
 We connected the battery to the ESC and soldered it. We also kept working on the CDR report and presentation. I tested connecting the flight controller to the Mission Planner on my laptop via a telemetry and it connected successfully.
 #### 10/13 12:40 PM
 We gave the CDR presentation.
-# Thoughts:  
+### Thoughts:  
 Andrew's absence has not slowed us too much, and by this point we have adapted quite well as a three-member team. I believe we can still easily succeed if we keep working together as a team.
 ### Week of 10/03
 #### 10/03 12:40 PM
@@ -148,12 +141,8 @@ Some of the questions that came up this meeting were:
 * Should we build a mobile app instead of a web app?
 * How will we design our drone for a user to be able to place and retrieve packages from it?
 
-
-# Sketches
 ![](http://i.imgur.com/PHOoLF2.jpg)
 
-# Results
-404 - Results not found
 
 # Thoughts
 I believe this is the perfect team for this job. It is probably one of the more challenging projects I've been in, but this team seems to be covering everyone's strengths in a very nice manner. I cannot see how this can go wrong.
