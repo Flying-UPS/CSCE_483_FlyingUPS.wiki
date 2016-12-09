@@ -30,8 +30,7 @@ We planned to meet on Friday, but Sam decided to work on his backlogged ECEN 454
 * Box and battery misaligned (readjust them)  
 * Motor cap nut missing (bought 4 replacement lock nuts at Lowe's size = 6m)  
 * Back legs broken, one lost (temp fix with rubber bands)  
-  
-![Holster_plate](https://cloud.githubusercontent.com/assets/22061552/20707628/caf0db1a-b5f1-11e6-959e-2a73351dd230.jpg)  
+   
 ![11_28_16]( https://cloud.githubusercontent.com/assets/22061552/20707629/caf118e6-b5f1-11e6-9c95-36788b8cd7b8.jpg)  
    
 ## Week of 11-23-2016  
@@ -56,8 +55,7 @@ This week, I worked more with mission planner and the control side of things. I 
   
 ## Week of 10-28-2016  
 This week, we successful got all the motors spinning in the lab and I realized this project is a lot more dangerous than previously thought. That test was carried out with a hardwired connection though, so telemetry communication is the next step. On Monday, Sam and I ran the wires for the motors through the arms and attached the ESC to the drone body. On Wednesday, I spent most of the time installing the back light for the RC transmitter. As a team after that, we ate lunch and went to Hobby Lobby to buy a box for carrying our payload. The box fits nicely, but is clear plastic which makes it an eyesore. I suggest we paint the box either black, red, or possibly green to match the other components. Next week, I would like to start attaching pieces to their final place so we can do remote testing more easily.  
-![10_26_16](https://cloud.githubusercontent.com/assets/22061552/19852928/35f426d0-9f34-11e6-849e-85ee049cfc9b.jpg)  
-![10_24_16](https://cloud.githubusercontent.com/assets/22061552/19852927/35f1dc2c-9f34-11e6-8def-3df0de02cb57.jpg)  
+![10_26_16](https://cloud.githubusercontent.com/assets/22061552/19852928/35f426d0-9f34-11e6-849e-85ee049cfc9b.jpg)   
   
 ## Week of 10-21-2016  
 This week began with the whole team working on getting the motors running. On monday, we spent a large amount of time outside HRBB trying to arm and fly the drone. We were able to ARM the drone, but no flight.  
